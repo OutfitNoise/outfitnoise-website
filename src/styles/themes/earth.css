@@ -1,0 +1,75 @@
+/* EARTH, "Naturally You": linen, moss and clay, soft corners, a little paper grain. */
+[data-theme="earth"] {
+  --background: light-dark(#f5f1e8, #171b15);
+  --background-secondary: light-dark(#eee8db, #20251b);
+  --surface: light-dark(#fffcf5, #282e22);
+  --surface-raised: light-dark(#fffefa, #333a2b);
+  --surface-hover: light-dark(#e7dfcd, #3d4534);
+  --surface-active: light-dark(#dcd3c0, #49523e);
+  --surface-disabled: light-dark(#e7dfcd, #3d4534);
+  --foreground: light-dark(#34382d, #f3eedf);
+  --foreground-secondary: light-dark(#494d3f, #d9d8c4);
+  --muted-foreground: light-dark(#5b5e4a, #bbc2ab);
+  --primary: light-dark(#506348, #a6bb91);
+  --primary-foreground: light-dark(#ffffff, #172010);
+  --primary-hover: light-dark(#43543c, #b7caa4);
+  --primary-active: light-dark(#364530, #93a97e);
+  --secondary: light-dark(#d9b99b, #7f654e);
+  --secondary-foreground: light-dark(#34382d, #ffffff);
+  --accent: light-dark(#a55e42, #d9a080);
+  --accent-foreground: light-dark(#ffffff, #172010);
+  --selected: var(--primary);
+  --selected-foreground: var(--primary-foreground);
+  --border: light-dark(#dcd3c0, #414a36);
+  --border-subtle: light-dark(#e8e1d1, #333a2b);
+  --border-strong: light-dark(#b5a98e, #6d785d);
+  --input: light-dark(#827b63, #8d977b);
+  --success: light-dark(#3a6632, #a9d39a);
+  --warning: light-dark(#7c5011, #e6bf78);
+  --destructive: light-dark(#9c2f1c, #f2a18b);
+  --info: light-dark(#3b5f73, #a8c8d8);
+  --image-background: light-dark(#e6dcc8, #d8ccb4);
+  --image-foreground: #34382d;
+  --navigation-background: light-dark(#fffcf5, #20251b);
+  --navigation-active: light-dark(#e4e6d3, #3a4430);
+  --navigation-active-foreground: light-dark(#43543c, #cfdfbd);
+  --navigation-marker: var(--accent);
+  --sidebar-active: var(--navigation-active);
+
+  --font-display: "Fraunces", "Fraunces Fallback", Georgia, serif;
+  --font-body: "Nunito Sans", "Nunito Sans Fallback", system-ui, sans-serif;
+  --display-weight: 600;
+  --heading-weight: 600;
+  --button-weight: 700;
+  --navigation-weight: 600;
+  --display-letter-spacing: -0.02em;
+  --heading-line-height: 1.18;
+  --display-scale: 0.82;
+  --heading-scale: 0.88;
+
+  --radius-card: 16px;
+  --radius-button: 16px;
+  --radius-input: 12px;
+  --radius-dialog: 20px;
+  --radius-badge: 12px;
+  --radius-image: 14px;
+  --shadow-sm: 0 1px 3px light-dark(#4a3f281f, #0000004d);
+  --shadow-md: 0 6px 18px light-dark(#4a3f281f, #00000059);
+  --shadow-lg: 0 18px 48px light-dark(#4a3f2833, #00000080);
+  --shadow-card: 0 2px 10px light-dark(#4a3f2814, #0000004d);
+  --shadow-image: inset 0 0 0 1px light-dark(#4a3f281a, #0000);
+  --quick-action-shadow: var(--shadow-md);
+  --icon-stroke: 1.75;
+  --motion-fast: 180ms;
+  --motion-normal: 220ms;
+  --motion-slow: 260ms;
+  --motion-easing: cubic-bezier(0.33, 0, 0.2, 1);
+  --motion-hover-scale: 1.01;
+  /* Fibres in the paper. */
+  --page-texture: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180' stroke='%238c7a55' stroke-opacity='.16' fill='none'%3E%3Cpath d='M12 30q9-5 17 1M70 12q-3 9 4 15M130 40q10 2 14-5M30 92q7 6 16 2M96 80q2-9 11-9M160 100q-8 4-7 13M20 150q8-6 15 0M84 140q9 1 12 9M140 160q3-8 11-7'/%3E%3C/svg%3E");
+  /* A twig. */
+  --ornament-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 72 20'%3E%3Cpath d='M2 12Q36 4 70 10' fill='none' stroke='%23000' stroke-width='1.4'/%3E%3Cpath d='M16 9q-3-8 5-9 4 6-5 9ZM30 7q0-8 8-7 1 7-8 7ZM22 11q0 8 8 7 0-8-8-7ZM38 9q3 8 10 5-1-7-10-5ZM46 7q2-7 9-5 0 6-9 5Z'/%3E%3C/svg%3E");
+  --ornament-width: 4.5rem;
+  --ornament-height: 1.25rem;
+  --ornament-color: var(--accent);
+}

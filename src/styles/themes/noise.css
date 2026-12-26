@@ -1,0 +1,60 @@
+/* NOISE, "The Original": dark editorial neo-brutalism. The dark values are the look the app has always had. */
+[data-theme="noise"] {
+  --background: light-dark(#f2f0eb, #0b0b0b);
+  --background-secondary: light-dark(#eae8e3, #111111);
+  --surface: light-dark(#ffffff, #141414);
+  --surface-raised: light-dark(#f8f7f4, #1c1c1c);
+  --surface-hover: light-dark(#e4e1da, #242424);
+  --surface-active: light-dark(#d9d6ce, #2a2a2a);
+  --foreground: light-dark(#0b0b0b, #f2f0eb);
+  --foreground-secondary: light-dark(#404040, #b5b5b5);
+  --muted-foreground: light-dark(#565656, #969696);
+  --primary: light-dark(#c9231a, #ff3b30);
+  --primary-foreground: light-dark(#ffffff, #0b0b0b);
+  --primary-hover: light-dark(#b31d15, #ff5147);
+  --primary-active: light-dark(#991710, #e63328);
+  --secondary: light-dark(#d9d6ce, #2a2a2a);
+  --secondary-foreground: var(--foreground);
+  --accent: var(--primary);
+  --accent-foreground: var(--primary-foreground);
+  --border: light-dark(#c8c5bf, #303030);
+  --border-subtle: light-dark(#dad7d1, #252525);
+  --border-strong: light-dark(#8b8882, #565656);
+  --input: light-dark(#757575, #808080);
+  --success: light-dark(#1f6b36, #83c995);
+  --warning: light-dark(#7a5000, #e8b85c);
+  --destructive: light-dark(#b3170e, #ff6b61);
+  --info: light-dark(#1f5c94, #8eb8e5);
+  --card: var(--background);
+  --image-background: #d6d3cb;
+  --image-foreground: #0b0b0b;
+
+  --font-display: "Anton", "Anton Fallback", "Arial Narrow", Impact, sans-serif;
+  --font-heading: "Barlow Condensed", "Barlow Condensed Fallback", "Arial Narrow", sans-serif;
+  --font-body: "Inter", "Inter Fallback", system-ui, sans-serif;
+  --font-navigation: var(--font-heading);
+  --font-button: var(--font-heading);
+  --font-metadata: "JetBrains Mono", "JetBrains Mono Fallback", ui-monospace, monospace;
+  --display-weight: 400;
+  --heading-weight: 800;
+  --button-weight: 700;
+  --navigation-weight: 600;
+  --heading-line-height: 1.1;
+  --display-scale: 1;
+  --heading-scale: 1;
+  --label-size: 1.125rem;
+  --heading-transform: uppercase;
+  --button-transform: uppercase;
+  --navigation-transform: uppercase;
+  --metadata-transform: uppercase;
+
+  --radius-card: 0px;
+  --radius-button: 0px;
+  --radius-input: 0px;
+  --radius-dialog: 0px;
+  --radius-badge: 0px;
+  --radius-image: 0px;
+  --motion-fast: 100ms;
+  --motion-normal: 150ms;
+  --motion-slow: 180ms;
+}

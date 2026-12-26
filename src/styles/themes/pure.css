@@ -1,0 +1,60 @@
+/* PURE, "Clean & Simple": neutral, balanced, without decoration. Follows the device by default. */
+[data-theme="pure"] {
+  --background: light-dark(#f7f8fa, #111214);
+  --background-secondary: light-dark(#f1f3f5, #17191c);
+  --surface: light-dark(#ffffff, #1d2024);
+  --surface-raised: light-dark(#ffffff, #25292e);
+  --surface-hover: light-dark(#e9ecf0, #2e3338);
+  --surface-active: light-dark(#dde1e7, #3a4047);
+  --foreground: light-dark(#171717, #f5f6f8);
+  --foreground-secondary: light-dark(#3f4349, #d3d7dd);
+  --muted-foreground: light-dark(#5d6167, #adb3bc);
+  --primary: light-dark(#282828, #f1f3f5);
+  --primary-foreground: light-dark(#ffffff, #151617);
+  --primary-hover: light-dark(#3a3a3a, #ffffff);
+  --primary-active: light-dark(#111111, #d9dde2);
+  --secondary: light-dark(#e9ecf0, #2e3338);
+  --secondary-foreground: var(--foreground);
+  --accent: light-dark(#687383, #b8c0cc);
+  --accent-foreground: light-dark(#ffffff, #151617);
+  --border: light-dark(#dfe3e8, #33383f);
+  --border-subtle: light-dark(#eceff2, #272b30);
+  --border-strong: light-dark(#b4bbc4, #59616b);
+  --input: light-dark(#7f8791, #7f8791);
+  --success: light-dark(#1d6b3f, #8fd3a8);
+  --warning: light-dark(#7d5200, #e9c06f);
+  --destructive: light-dark(#b3261e, #ff9a91);
+  --info: light-dark(#1f5fa8, #9cc3f0);
+  --image-background: light-dark(#eceff2, #d9dde2);
+  --image-foreground: #171717;
+  --navigation-background: light-dark(#ffffff, #17191c);
+  --sidebar-active: var(--surface-hover);
+
+  --font-display: "Manrope", "Manrope Fallback", system-ui, sans-serif;
+  --font-body: "Inter", "Inter Fallback", system-ui, sans-serif;
+  --display-weight: 700;
+  --heading-weight: 700;
+  --button-weight: 600;
+  --navigation-weight: 500;
+  --display-letter-spacing: -0.03em;
+  --heading-letter-spacing: -0.015em;
+  --heading-line-height: 1.2;
+  --display-scale: 0.76;
+  --heading-scale: 0.84;
+
+  --radius-card: 12px;
+  --radius-button: 10px;
+  --radius-input: 10px;
+  --radius-dialog: 16px;
+  --radius-badge: 8px;
+  --radius-image: 10px;
+  --shadow-sm: 0 1px 2px light-dark(#1717170f, #0000004d);
+  --shadow-md: 0 4px 12px light-dark(#17171714, #00000059);
+  --shadow-lg: 0 12px 40px light-dark(#17171726, #00000080);
+  --shadow-card: var(--shadow-sm);
+  --icon-stroke: 1.75;
+  --motion-fast: 120ms;
+  --motion-normal: 160ms;
+  --motion-slow: 200ms;
+  --motion-easing: cubic-bezier(0.2, 0, 0, 1);
+}

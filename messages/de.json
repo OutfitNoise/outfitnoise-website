@@ -1,0 +1,713 @@
+{
+  "common": {
+    "skip": "Zum Inhalt springen",
+    "github": "Auf GitHub ansehen",
+    "docs": "Dokumentation",
+    "tagline": "Dein Schrank. Deine Regeln. Dein Noise.",
+    "homeLink": "OUTFITNOISE, Startseite",
+    "example": "Beispiel"
+  },
+  "nav": {
+    "main": "Hauptnavigation",
+    "home": "Start",
+    "features": "Funktionen",
+    "themes": "Themes",
+    "selfHosting": "Self-Hosting",
+    "community": "Community",
+    "faq": "FAQ",
+    "contact": "Kontakt",
+    "imprint": "Impressum",
+    "privacy": "Datenschutz",
+    "language": "Sprache",
+    "openMenu": "Menü öffnen",
+    "closeMenu": "Menü schließen",
+    "menu": "Menü"
+  },
+  "footer": {
+    "text": "Ein digitaler Kleiderschrank auf deinem eigenen Server. Open Source, gemacht für private Nutzung.",
+    "explore": "Entdecken",
+    "project": "Projekt",
+    "legal": "Rechtliches",
+    "releases": "Versionen",
+    "issues": "Issues",
+    "license": "Lizenz",
+    "security": "Sicherheitslücke melden",
+    "note": "Copyright 2026 panic-Patrick. Die Screenshots zeigen erfundene Beispieldaten."
+  },
+  "appearance": {
+    "button": "Theme: {theme}. Ändern",
+    "title": "Theme",
+    "text": "Verändert die ganze Website. Dein Browser merkt es sich.",
+    "mode": "Helligkeit",
+    "modes": {
+      "light": "Hell",
+      "dark": "Dunkel",
+      "system": "Wie das Gerät"
+    },
+    "more": "Alle Themes im Detail ansehen",
+    "sample": "Anziehen",
+    "themes": {
+      "noise": {
+        "subtitle": "Das Original",
+        "text": "Schwarz, Signalrot und laute Schrift. So hat alles angefangen."
+      },
+      "blush": {
+        "subtitle": "Sanft & verspielt",
+        "text": "Rosétöne, runde Formen und eine romantische Schrift."
+      },
+      "vogue": {
+        "subtitle": "Leiser Luxus",
+        "text": "Papier, Tinte, feine Linien und etwas Gold."
+      },
+      "pure": {
+        "subtitle": "Klar & einfach",
+        "text": "Neutral, übersichtlich und ohne Schmuck."
+      },
+      "earth": {
+        "subtitle": "Natürlich du",
+        "text": "Leinen, Moos und Ton mit weichen Ecken."
+      },
+      "chrome": {
+        "subtitle": "Digitale Identität",
+        "text": "Violette Nacht, Kanten in Cyan und ein feines Raster."
+      }
+    }
+  },
+  "meta": {
+    "home": {
+      "title": "OUTFITNOISE: dein digitaler Kleiderschrank zum Selbsthosten",
+      "description": "Kleidung ordnen, Kombinationen entdecken und Outfit-Feedback mit KI bekommen. Selbst gehostet, Open Source, auf Deutsch und Englisch."
+    },
+    "features": {
+      "title": "Funktionen",
+      "description": "Was OUTFITNOISE kann: Schrank, Erkennung aus Fotos, Outfit-Scan, Bewertungen, Looks für jeden Tag, Stilprofil und mehr, mit echten Screenshots."
+    },
+    "themes": {
+      "title": "Sechs Themes, hell und dunkel",
+      "description": "NOISE, BLUSH, VOGUE, PURE, EARTH und CHROME. Probiere jedes Theme direkt auf dieser Website aus und vergleiche alle."
+    },
+    "selfHosting": {
+      "title": "Self-Hosting",
+      "description": "Was du brauchst, um OUTFITNOISE auf deinem Server zu betreiben: Voraussetzungen, Installation, KI-Anbieter, Speicher und Backups."
+    },
+    "community": {
+      "title": "Community",
+      "description": "Fehler melden, Ideen vorschlagen, übersetzen oder ein Theme bauen. So machst du bei OUTFITNOISE mit, und das erlaubt die Lizenz."
+    },
+    "faq": {
+      "title": "Häufige Fragen",
+      "description": "Kosten, Hosting, KI-Anbieter, Fotos, Datenschutz und Lizenz: kurze Antworten zu OUTFITNOISE."
+    },
+    "contact": {
+      "title": "Kontakt",
+      "description": "Schreib dem Projekt OUTFITNOISE. Fehler und Ideen sind auf GitHub am besten aufgehoben."
+    },
+    "imprint": {
+      "title": "Impressum",
+      "description": "Wer für diese Website verantwortlich ist."
+    },
+    "privacy": {
+      "title": "Datenschutzerklärung",
+      "description": "Welche Daten diese Website verarbeitet und was dein Browser speichert."
+    },
+    "notFound": "Seite nicht gefunden",
+    "socialAlt": "Das Logo von OUTFITNOISE neben Kleidungsstücken aus der App, mit der Zeile: Dein Schrank. Deine Regeln. Dein Noise."
+  },
+  "shots": {
+    "today": "Die Seite Heute der App: ein Look aus Regenjacke, Pullover, dunkelblauer Hose und Stiefeln, daneben zwei Alternativen.",
+    "closet": "Der Schrank: freigestellte Kleidungsstücke im Raster mit Suche, Filtern und Kategorien.",
+    "item": "Eine dunkelblaue Wollhose im Detail, mit Farbe, Art, Material, Muster und Stil.",
+    "rating": "Eine Outfit-Bewertung: insgesamt 8 von 10, die wichtigste Änderung und Punkte für jedes Kriterium.",
+    "noise-ai": "Ein Chat mit Noise AI. Die Antwort auf die Frage nach einem Ausstellungsabend ist ein Look aus dem eigenen Schrank.",
+    "style-dna": "Die Seite Stil-DNA: Hauptstile, Farben, Passform, Accessoires und Musik, jeweils mit Knopf zum Ändern.",
+    "setup": "Schritt 2 von 3 der Einrichtung: Auswahl aus sechs Themes mit Vorschau.",
+    "scan": "Teile aus einem Outfit-Foto: Zu jedem gefundenen Teil wählst du neu, schon vorhanden oder weglassen.",
+    "appearance": "Die Einstellungen zum Erscheinungsbild mit sechs Themes, Helligkeit und Vorschau.",
+    "outfits": "Gespeicherte und getragene Outfits als Raster kleiner Collagen.",
+    "accessories": "Der Schrank, gefiltert nach Accessoires wie Taschen, Gürteln und Schals.",
+    "ai-settings": "Die KI-Einstellungen: Anbieter, Adresse, Schlüssel und Auswahl der Modelle.",
+    "invitations": "Die Einladungen in den Einstellungen: Name, Sprache und ein Knopf, der den Link erstellt."
+  },
+  "pieces": {
+    "tee": "schwarzes T-Shirt mit Schallwelle",
+    "cargo": "olivgrüne Cargohose",
+    "sneaker": "schwarze hohe Sneaker",
+    "beanie": "anthrazitfarbene Beanie",
+    "necklace": "silberne Halskette",
+    "jacket": "dunkle Jacke"
+  },
+  "home": {
+    "lines": ["Dein Schrank.", "Deine Regeln.", "Dein Noise."],
+    "lead": "Entdecke deinen Kleiderschrank neu. Ordne deine Kleidung, probiere Kombinationen aus und erhalte persönliches Outfit-Feedback mit KI.",
+    "primary": "Selbst hosten",
+    "caption": "Die echte App mit Beispielkleidung, im Theme, das du hier wählst.",
+    "showcaseTitle": "Schau rein",
+    "showcaseText": "Echte Ansichten der App mit erfundener Beispielkleidung. Der erste Reiter ist eine kleine Demo zum Ausprobieren.",
+    "featuresTitle": "Es beginnt mit dem, was du hast",
+    "featuresText": "Nicht mit einem Shop. OUTFITNOISE kennt deine Kleidung, das Wetter und deine Pläne und macht daraus etwas.",
+    "featuresLink": "Alle Funktionen",
+    "highlights": [
+      {
+        "title": "Einmal fotografieren",
+        "text": "Ein Foto von einem Teil oder von einem ganzen Outfit. Die KI erkennt Art, Farbe und Material, und du bestätigst."
+      },
+      {
+        "title": "Bis zu drei Looks am Tag",
+        "text": "Aus deinem eigenen Schrank, passend zu Wetter und Plänen. Tausche ein Teil oder pinne dein Lieblingsstück an."
+      },
+      {
+        "title": "Feedback mit Begründung",
+        "text": "Dein Outfit-Foto bekommt Punkte pro Kriterium und die eine Änderung, die am meisten bringt."
+      },
+      {
+        "title": "Dein Stil statt Trend",
+        "text": "Du bestimmst, was zu dir passt: Hauptstile, Farben, Passform, sogar Musik. Jederzeit änderbar."
+      }
+    ],
+    "themesTitle": "Gleiche Kleidung, neuer Noise",
+    "themesText": "Sechs Themes aus der App. Wähle eins, und die ganze Website zieht mit.",
+    "themesLink": "Alle Themes vergleichen",
+    "hostTitle": "Läuft bei dir",
+    "hostText": "Ein Server, Docker Compose oder Coolify und deine eigene Adresse. Die Datenbank gehört zur Installation, ein Konto bei uns gibt es nicht.",
+    "hostLink": "So funktioniert Self-Hosting",
+    "privacyTitle": "Dein Schrank ist privat",
+    "privacyText": "Ein Kleiderschrank verrät viel. Deshalb geht die App so damit um:",
+    "privacy": [
+      {
+        "title": "Fotos bleiben auf deinem Server",
+        "text": "Sie werden verschlüsselt gespeichert. Die Schlüssel gehören dir."
+      },
+      {
+        "title": "KI nur, wenn du sie einrichtest",
+        "text": "Du wählst den Anbieter. Er bekommt die Fotos und Worte, die eine Aktion braucht, nie Name, E-Mail oder Standort."
+      },
+      {
+        "title": "Es geht auch ohne KI",
+        "text": "Schrank, Planung, Statistik und Vorschläge nach Regeln brauchen gar keinen Anbieter."
+      },
+      {
+        "title": "Nimm alles mit",
+        "text": "Exportiere deine Daten oder lösche dein Konto in den Einstellungen."
+      }
+    ],
+    "communityTitle": "Mach Lärm",
+    "communityText": "Der Code liegt offen lesbar auf GitHub. Melde, was klemmt, schlag vor, was fehlt, übersetze oder baue Theme Nummer sieben.",
+    "communityLink": "So machst du mit"
+  },
+  "showcase": {
+    "tabs": "Ansichten der App",
+    "real": "Screenshot mit Beispieldaten",
+    "views": {
+      "demo": {
+        "label": "Ausprobieren",
+        "text": "Ein simulierter Look des Tages. Wechsle ihn oder zieh ihn an."
+      },
+      "today": {
+        "label": "Heute",
+        "text": "Looks passend zu Wetter und Plänen des Tages."
+      },
+      "closet": {
+        "label": "Schrank",
+        "text": "Jedes Teil auf einen Blick, mit Suche und Filtern."
+      },
+      "item": {
+        "label": "Teil",
+        "text": "Details zu einem Teil. Geschätztes bleibt markiert, bis du es bestätigst."
+      },
+      "rating": {
+        "label": "Bewertung",
+        "text": "Punkte mit Begründung und was du zuerst ändern kannst."
+      },
+      "noise-ai": {
+        "label": "Noise AI",
+        "text": "Stell eine Frage und bekomme einen Look aus deinem Schrank."
+      },
+      "appearance": {
+        "label": "Themes",
+        "text": "Sechs Looks für die App selbst."
+      }
+    },
+    "demo": {
+      "badge": "Demo: simuliert, nichts wird gesendet",
+      "title": "Heute",
+      "weather": "12°, trocken, leichter Wind",
+      "look": "Look {number} von {count}: {pieces}",
+      "other": "Anderer Look",
+      "wear": "Anziehen",
+      "worn": "Heute getragen",
+      "wornText": "In der App zählt der Look jetzt für deine Statistik.",
+      "names": ["Street, entspannt", "Mit einer Schicht", "Ein glänzendes Detail"]
+    }
+  },
+  "features": {
+    "title": "Was es kann",
+    "lead": "Vierzehn Dinge, die OUTFITNOISE heute wirklich kann. Jeder Screenshot stammt aus der App, mit erfundener Beispielkleidung. Auch die Antworten der KI darin sind Beispieltexte.",
+    "contents": "Auf dieser Seite",
+    "groups": {
+      "closet": "Dein Schrank",
+      "ai": "Deine Outfits",
+      "you": "Dein Stil",
+      "system": "Deine Installation"
+    },
+    "items": {
+      "wardrobe": {
+        "title": "Digitaler Kleiderschrank",
+        "text": "Deine ganze Kleidung an einem Ort: freigestellt, nach Kategorie sortiert und nach Name, Marke oder Farbe zu finden. Die App merkt sich auch, was du trägst und was in der Wäsche ist.",
+        "example": "Du stehst im Laden vor einem dunkelblauen Pullover. Eine kurze Suche zeigt: Zwei davon hast du schon."
+      },
+      "recognition": {
+        "title": "Erkennung aus einem Foto",
+        "text": "Mach ein Foto, und die KI schlägt Art, Farbe, Muster, Material, Passform und mehr vor. Was sie nur schätzt, bleibt markiert, bis du es bestätigst oder korrigierst.",
+        "example": "Aus einer Hose auf dem Boden wird „dunkelblaue Wollhose, uni, Bundfalte“. Einmal bestätigen, und der Eintrag ist fertig."
+      },
+      "scan": {
+        "title": "Outfit-Scan",
+        "text": "Aus einem Foto vom ganzen Outfit werden mehrere Einträge. Die App vergleicht jedes Teil mit deinem Schrank, fragt nach, wenn sie unsicher ist, und speichert nur, was du bestätigst.",
+        "example": "Auf dem Spiegelfoto sind Pullover, Hose und Schuhe. Die Hose hast du schon, also kommen nur zwei Teile dazu."
+      },
+      "accessories": {
+        "title": "Accessoires",
+        "text": "Taschen, Gürtel, Schals, Mützen und Schmuck gehören genauso zum Schrank und können Teil jedes Looks sein.",
+        "example": "Du trägst Silber und magst es dezent. Das sagst du einmal im Stilprofil, und die Vorschläge richten sich danach."
+      },
+      "suggestions": {
+        "title": "Looks für heute und morgen",
+        "text": "Mit KI bekommst du bis zu drei Looks für den Tag aus deinem Schrank, passend zu Wetter, Anlass und Stil. Ohne KI schlägt die App Looks nach festen Regeln vor.",
+        "example": "Morgens sechs Grad und Regen, Kundentermin, danach Ausstellung: erst die Regenjacke, mittags reicht der Pullover."
+      },
+      "rating": {
+        "title": "Outfit-Bewertung",
+        "text": "Schick ein Foto von dem, was du trägst. Du bekommst Punkte für Farben, Schichten, Schuhe, Anlass und mehr, siehst, was schon passt, und die Änderung, die am meisten bringt. Was das Foto nicht zeigt, bekommt keine Punkte.",
+        "example": "„Krempel die Ärmel einmal um.“ Zwei Sekunden, und der Look wirkt leichter."
+      },
+      "aware": {
+        "title": "Rat aus deinem eigenen Schrank",
+        "text": "Noise AI ist ein Chat, der deine Teile kennt. Die Antworten sind Looks, die du anziehen, speichern oder ändern kannst, denn jedes Teil darin hängt in deinem Schrank.",
+        "example": "„Was ziehe ich heute Abend zur Ausstellung an?“ Die Antwort: heller Pullover, dunkelblaue Hose, braune Stiefel."
+      },
+      "profile": {
+        "title": "Stil-DNA",
+        "text": "Deine Hauptstile, Nebenstile, Lieblingsfarben, Passform, Schmuck und sogar deine Musik. Sie entsteht aus deinen eigenen Antworten, und jede Zeile lässt sich ändern.",
+        "example": "Minimalist und Smart Casual, etwas Workwear, niemals Techwear. Die Vorschläge halten sich daran."
+      },
+      "onboarding": {
+        "title": "Start in drei Schritten",
+        "text": "Sprache, Theme, KI: Die Einrichtung fragt nur, was nötig ist. Die KI kannst du überspringen und später ergänzen. Danach hilft dir die App bei den ersten Teilen.",
+        "example": "Deutsch wählen, EARTH nehmen, KI überspringen. Der Schrank ist offen."
+      },
+      "themes": {
+        "title": "Sechs Themes",
+        "text": "NOISE, BLUSH, VOGUE, PURE, EARTH und CHROME, jeweils hell und dunkel. Ein Theme ändert nur das Aussehen der App, nie die Empfehlungen.",
+        "example": "Eine Person mag es laut, die andere leise. Jedes Konto hat sein eigenes Theme."
+      },
+      "languages": {
+        "title": "Deutsch und Englisch",
+        "text": "Die ganze App spricht beide Sprachen, auch die Antworten der KI. Was du selbst schreibst, bleibt, wie es ist.",
+        "example": "Zwei Personen teilen sich eine Installation, eine auf Deutsch, die andere auf Englisch."
+      },
+      "providers": {
+        "title": "KI deiner Wahl",
+        "text": "OpenAI, OpenRouter, Groq, Mistral oder ein lokales Modell mit Ollama oder LM Studio. Auch andere Adressen mit OpenAI-kompatibler Schnittstelle können funktionieren. Dein Schlüssel wird verschlüsselt gespeichert.",
+        "example": "Mit Ollama auf dem eigenen Rechner verlassen Fotos dein Netzwerk nicht, auch nicht für die Erkennung."
+      },
+      "invites": {
+        "title": "Einladung statt offener Anmeldung",
+        "text": "Niemand kann sich einfach registrieren. Wer die Installation betreibt, erstellt einen Link, der einmal funktioniert und sieben Tage gilt. Jede Person hat ihren eigenen Schrank.",
+        "example": "Du schickst Sam einen Link. Sam wählt ein Passwort und startet mit einem leeren Schrank, den du in der App nicht sehen kannst."
+      },
+      "selfHosting": {
+        "title": "Auf deinem eigenen Server",
+        "text": "OUTFITNOISE läuft mit Docker Compose oder Coolify. App, Hintergrunddienst und Datenbank kommen zusammen, über Updates und Backups entscheidest du.",
+        "example": "Ein kleiner Server zu Hause oder ein gemieteter: Mit Adresse und HTTPS ist der Schrank auch auf dem Handy."
+      }
+    },
+    "command": "Der Beginn einer Installation",
+    "end": "Genug gelesen? Sieh es in deinen Farben."
+  },
+  "themesPage": {
+    "title": "Sechs Arten, laut zu sein",
+    "lead": "Das sind die Themes der App, mit denselben Farben, Schriften und Ecken. Wähle eins, und diese Website trägt es. Jedes Theme ist für alle da und ändert nie, was die App empfiehlt.",
+    "choose": "Theme wählen",
+    "preview": "{theme}, in der App gezeigt",
+    "detailsTitle": "Jedes im Detail",
+    "apply": "{theme} anziehen",
+    "fonts": "Schriften",
+    "roles": {
+      "display": "Titel",
+      "heading": "Überschriften",
+      "body": "Text",
+      "metadata": "Kleingedrucktes"
+    },
+    "palette": "Farben, {mode}",
+    "swatches": ["Hintergrund", "Fläche", "Text", "Akzent"],
+    "madeFor": "Gemacht für: {mode}",
+    "sentence": "Graue Jacke, olivgrüne Hose. Fertig.",
+    "shotDesktop": "Die Seite Heute der App in {theme}, {mode}, am Computer",
+    "shotMobile": "Die Seite Heute der App in {theme}, {mode}, auf dem Handy",
+    "compareTitle": "Nebeneinander",
+    "compareText": "Derselbe Look, dieselben Worte, sechs Themes. Nur das Design ist anders.",
+    "compareMode": "Vergleichen in"
+  },
+  "hosting": {
+    "title": "Dein Server, dein Schrank",
+    "lead": "Self-Hosting heißt: Die App läuft auf einem Computer, den du kontrollierst, zu Hause oder gemietet. Es gibt keinen zentralen Dienst von OUTFITNOISE, also liegen deine Fotos bei niemand anderem.",
+    "guide": "Installationsanleitung öffnen",
+    "benefitsTitle": "Warum das Ganze",
+    "benefits": [
+      {
+        "title": "Du hast die Daten",
+        "text": "Fotos und Schrank liegen auf deinem Server, die Fotos dort verschlüsselt."
+      },
+      {
+        "title": "Du wählst die KI",
+        "text": "Ein großer Anbieter, ein kleiner, einer im eigenen Netz oder gar keiner."
+      },
+      {
+        "title": "Du wählst den Zeitpunkt",
+        "text": "Updates kommen, wenn du sie installierst. Keine Funktion verschwindet über Nacht."
+      },
+      {
+        "title": "Und du bist verantwortlich",
+        "text": "Updates, Backups und der Zugang zum Server sind deine Aufgabe. Das ist der ehrliche Preis."
+      }
+    ],
+    "needsTitle": "Was du brauchst",
+    "needs": [
+      {
+        "title": "Server",
+        "text": "Linux auf einem 64-Bit-Prozessor von Intel oder AMD (linux/amd64). Ein Image für ARM gibt es noch nicht."
+      },
+      {
+        "title": "Docker",
+        "text": "Docker mit Compose v2 oder ein Coolify-Server, der es schon mitbringt."
+      },
+      {
+        "title": "Adresse",
+        "text": "Eine Domain mit HTTPS. Ein Proxy wie der in Coolify holt das Zertifikat."
+      },
+      {
+        "title": "Datenbank",
+        "text": "Nichts zu tun. PostgreSQL gehört zur Installation."
+      },
+      {
+        "title": "KI",
+        "text": "Optional: die Adresse eines Anbieters und meist ein Schlüssel. Für Fotos ist ein Modell nötig, das Bilder versteht."
+      }
+    ],
+    "stepsTitle": "Von null zum Schrank",
+    "steps": [
+      {
+        "title": "Dateien holen",
+        "text": "Das Skript erstellt die Konfiguration, alle Passwörter und die beiden Schlüssel."
+      },
+      {
+        "title": "Starten",
+        "text": "App, Hintergrunddienst und Datenbank starten zusammen. Die Datenbank richtet sich selbst ein."
+      },
+      {
+        "title": "Adresse öffnen",
+        "text": "Mit dem Einrichtungscode aus dem Skript wirst du Betreiber. Dann wählst du Sprache, Theme und, wenn du magst, eine KI."
+      },
+      {
+        "title": "Leute einladen",
+        "text": "Jeder Link funktioniert einmal und gilt sieben Tage."
+      }
+    ],
+    "stepsNote": "Gekürzt. Setze die Nummer einer echten Version ein. Die Anleitung enthält jeden Schritt, auch für Coolify.",
+    "commands": "Befehle der ersten beiden Schritte",
+    "methodsTitle": "Zwei Wege",
+    "methods": [
+      {
+        "title": "Docker Compose",
+        "text": "Für einen Server, auf dem du das Terminal benutzt. Den HTTPS-Proxy bringst du mit."
+      },
+      {
+        "title": "Coolify",
+        "text": "Für eine Weboberfläche mit Zertifikaten, Logs und Updates. Coolify kann die Geheimnisse erzeugen."
+      }
+    ],
+    "methodLinks": ["Anleitung für Docker Compose", "Anleitung für Coolify"],
+    "dataTitle": "Wo was liegt",
+    "data": [
+      {
+        "title": "Fotos",
+        "text": "Verschlüsselt in einem Volume auf deinem Server. Zwei Gigabyte pro Person sind die Voreinstellung."
+      },
+      {
+        "title": "Schrank, Looks, Profil",
+        "text": "In der PostgreSQL-Datenbank der Installation."
+      },
+      {
+        "title": "KI-Schlüssel",
+        "text": "Verschlüsselt in der Datenbank. Jede Person kann ihren eigenen nutzen."
+      },
+      {
+        "title": "Was den Server verlässt",
+        "text": "Fotos und Worte einer KI-Aktion gehen an den Anbieter, den du gewählt hast. Für das Wetter geht eine auf etwa einen Kilometer gerundete Position an Open-Meteo. Bei Shop-Links und Produktsuche fragt die App auch diese Dienste."
+      }
+    ],
+    "backupTitle": "Backups brauchen zwei Dinge",
+    "backupText": "Die Sicherung von Datenbank und Fotos und die beiden Schlüssel aus deiner Konfiguration. Ohne die Schlüssel kann niemand die Fotos wieder öffnen, auch du nicht. Bewahre sie an einem zweiten Ort auf.",
+    "backupLink": "Sichern und wiederherstellen",
+    "docsTitle": "Weiterlesen",
+    "docsText": "Die offizielle Dokumentation liegt im Repository der App, auf Englisch.",
+    "docs": {
+      "installation": "Installation",
+      "firstSetup": "Erste Einrichtung",
+      "reverseProxy": "Reverse Proxy und HTTPS",
+      "environment": "Umgebungsvariablen",
+      "ai": "KI-Anbieter",
+      "encryption": "Verschlüsselung",
+      "users": "Personen und Einladungen",
+      "updates": "Updates",
+      "dataProtection": "Datenschutz"
+    }
+  },
+  "community": {
+    "title": "Bring deinen eigenen Noise mit",
+    "lead": "OUTFITNOISE ist ein persönliches Projekt, das alle lesen, betreiben und verbessern können. Zum Mithelfen musst du nicht programmieren.",
+    "waysTitle": "Sieben Wege, mitzumachen",
+    "ways": {
+      "github": {
+        "title": "Code lesen",
+        "text": "Alles liegt in einem Repository: App, Dokumentation, Tests und Versionen.",
+        "link": "Repository öffnen"
+      },
+      "bug": {
+        "title": "Fehler melden",
+        "text": "Schreib, was du getan hast und was passiert ist. Bitte ohne Schlüssel, Fotos und private Adressen.",
+        "link": "Fehler melden"
+      },
+      "idea": {
+        "title": "Funktion vorschlagen",
+        "text": "Beschreibe zuerst die Situation, dann die Idee.",
+        "link": "Idee vorschlagen"
+      },
+      "contributing": {
+        "title": "Pull Request schicken",
+        "text": "Bei größeren Änderungen bitte zuerst ein Issue öffnen. Der Leitfaden erklärt Einrichtung, Prüfungen und Stil.",
+        "link": "Leitfaden lesen"
+      },
+      "translations": {
+        "title": "Übersetzen",
+        "text": "Pro Sprache gibt es eine Datei. Deutsch und Englisch sind vollständig, die nächste ist offen.",
+        "link": "So funktionieren Übersetzungen"
+      },
+      "docsIssue": {
+        "title": "Dokumentation verbessern",
+        "text": "Wenn ein Schritt in einer Anleitung bei dir nicht klappt, klappt er bei anderen auch nicht.",
+        "link": "Problem in der Doku melden"
+      },
+      "themes": {
+        "title": "Ein Theme bauen",
+        "text": "Ein Theme besteht aus Farben, Schriften und Ecken. Prüfungen sorgen dafür, dass es lesbar bleibt.",
+        "link": "So funktionieren Themes"
+      }
+    },
+    "philosophyTitle": "Was uns wichtig ist",
+    "philosophy": [
+      "Deine Kleidung zuerst. Die App hilft dir, zu tragen, was du hast.",
+      "Die KI schlägt vor, du entscheidest. Sie sagt, wenn sie etwas nicht weiß.",
+      "Stil hat kein Geschlecht und keine richtige Antwort.",
+      "Daten, die niemand braucht, werden nicht gesammelt."
+    ],
+    "licenseTitle": "Frei und Open Source",
+    "licenseText": "Der Code steht unter der GNU Affero General Public License, Version 3. Alle dürfen ihn nutzen, auch kommerziell. Wer ihn weitergibt oder eine geänderte Version über ein Netzwerk anbietet, legt auch den Quelltext offen.",
+    "allowedTitle": "Enthalten",
+    "allowed": [
+      "Private Nutzung auf dem eigenen Server",
+      "Änderungen, Forks und Weitergabe unter derselben Lizenz",
+      "Kommerzielle Nutzung, Verkauf und bezahltes Hosting"
+    ],
+    "deniedTitle": "Nicht enthalten",
+    "denied": [
+      "Weitergabe der App ohne ihren Quelltext",
+      "Eine geänderte Version online anbieten, ohne ihren Quelltext",
+      "Hinweise zu Copyright und Lizenz entfernen"
+    ],
+    "licenseNote": "Das ist eine Zusammenfassung. Es gilt nur der Lizenztext. Eine gesonderte Lizenz ohne diese Pflichten lässt sich vereinbaren.",
+    "licenseLink": "Lizenz lesen",
+    "licenseContact": "Zur Lizenz anfragen",
+    "conduct": "Verhaltenskodex"
+  },
+  "faq": {
+    "title": "Fragen",
+    "lead": "Kurze Antworten. Die langen stehen in der Dokumentation.",
+    "groups": {
+      "start": "Zum Einstieg",
+      "ai": "KI und Kosten",
+      "data": "Fotos und Personen",
+      "project": "Projekt und Lizenz"
+    },
+    "items": {
+      "what": {
+        "question": "Was ist OUTFITNOISE?",
+        "answer": "Ein digitaler Kleiderschrank, den du auf deinem eigenen Server betreibst. Er kennt deine Kleidung, schlägt Looks für den Tag vor, bewertet Outfits und beantwortet Stilfragen. Die KI ist optional."
+      },
+      "free": {
+        "question": "Ist OUTFITNOISE kostenlos?",
+        "answer": "Ja. Es gibt kein Abo und keine Bezahlversion. Du zahlst deinen eigenen Server und, falls du einen nutzt, den KI-Anbieter."
+      },
+      "host": {
+        "question": "Kann ich es selbst hosten?",
+        "answer": "Ja, das ist sogar der einzige Weg. Du brauchst einen Linux-Server (linux/amd64) mit Docker Compose oder Coolify und eine Domain mit HTTPS."
+      },
+      "knowledge": {
+        "question": "Brauche ich technisches Wissen?",
+        "answer": "Für die Installation etwas: Du solltest ein Terminal oder Coolify bedienen und eine Domain einrichten können. Für die Nutzung nicht."
+      },
+      "phone": {
+        "question": "Kann ich OUTFITNOISE auf dem Smartphone nutzen?",
+        "answer": "Ja. Es läuft im Browser und ist zuerst für Handys gemacht. Du kannst es zum Startbildschirm hinzufügen, dann öffnet es sich wie eine App. Eine Version im App Store gibt es nicht."
+      },
+      "appearance": {
+        "question": "Kann ich das Aussehen ändern?",
+        "answer": "Ja. Es gibt sechs Themes, jeweils hell und dunkel. Du kannst sie auf dieser Website ausprobieren."
+      },
+      "providers": {
+        "question": "Welche KI-Anbieter werden unterstützt?",
+        "answer": "In der Liste stehen OpenAI, OpenRouter, Groq, Mistral, Ollama und LM Studio. Andere Dienste mit OpenAI-kompatibler Schnittstelle können auch funktionieren. Wie gut die Ergebnisse sind, hängt vom Modell ab, und wir haben die Modelle nicht systematisch verglichen."
+      },
+      "key": {
+        "question": "Brauche ich einen API-Schlüssel?",
+        "answer": "Nur für KI von einem Anbieter, der einen verlangt. Lokale Modelle brauchen meist keinen. Wer die Installation betreibt, kann auch einen Schlüssel für alle anbieten."
+      },
+      "cost": {
+        "question": "Kostet die KI Geld?",
+        "answer": "Meistens ja. Die Rechnung kommt vom Anbieter, nicht von uns, und der Preis hängt vom Modell und von der Nutzung ab. Lokale Modelle kosten nur Strom und brauchen einen ausreichend starken Rechner."
+      },
+      "images": {
+        "question": "Wo werden meine Bilder gespeichert?",
+        "answer": "Auf dem Server der Installation, die du nutzt, verschlüsselt. Falls jemand anderes sie für dich betreibt: Wer den Server kontrolliert, kommt technisch an die Daten heran."
+      },
+      "external": {
+        "question": "Werden meine Bilder an externe Anbieter gesendet?",
+        "answer": "Nur wenn du einen externen KI-Anbieter einrichtest und eine Aktion nutzt, die das Foto braucht, zum Beispiel die Erkennung. Ohne KI oder mit einem lokalen Modell in deinem Netzwerk nicht. Für das, was der Anbieter erhält, gelten dessen Regeln."
+      },
+      "people": {
+        "question": "Können mehrere Personen dieselbe Installation nutzen?",
+        "answer": "Ja. Wer die Installation betreibt, lädt sie per Link ein. Alle haben ihren eigenen Schrank, Stil und ihr eigenes Theme, und niemand sieht in der App den Schrank einer anderen Person."
+      },
+      "contribute": {
+        "question": "Kann ich zum Projekt beitragen?",
+        "answer": "Ja, mit Fehlerberichten, Ideen, Übersetzungen, Dokumentation, Themes oder Code. Die Community-Seite zeigt, wo du anfangen kannst."
+      },
+      "commercial": {
+        "question": "Kann ich OUTFITNOISE kommerziell nutzen?",
+        "answer": "Ja. Die GNU AGPLv3 erlaubt Verkauf, bezahltes Hosting und kommerzielle Produkte. Gibst du die App weiter oder bietest du eine geänderte Version über ein Netzwerk an, musst du den Quelltext unter derselben Lizenz offenlegen. Willst du das nicht, frag nach einer gesonderten Lizenz."
+      }
+    },
+    "moreTitle": "Fehlt etwas?",
+    "moreText": "Schreib uns oder schau in die Dokumentation."
+  },
+  "contact": {
+    "title": "Sag etwas",
+    "lead": "Für Fragen, Kooperationen, Lizenzen und alles, was nicht in ein Issue passt.",
+    "githubTitle": "Fehler oder Idee?",
+    "githubText": "Bitte nutze GitHub. Dort sehen es auch andere, können etwas ergänzen, und du kannst verfolgen, was passiert.",
+    "bug": "Fehler melden",
+    "idea": "Idee vorschlagen",
+    "security": "Sicherheitslücke vertraulich melden",
+    "privacyText": "Deine Nachricht wird als E-Mail verschickt und nicht auf dieser Website gespeichert.",
+    "privacyLink": "Datenschutzerklärung",
+    "offTitle": "Das Kontaktformular ist gerade nicht verfügbar",
+    "offText": "Diese Website kann im Moment keine E-Mails senden. Bitte nutze stattdessen GitHub.",
+    "form": {
+      "title": "Kontaktformular",
+      "name": "Name",
+      "email": "E-Mail-Adresse",
+      "emailHint": "Für die Antwort.",
+      "category": "Thema (optional)",
+      "subject": "Betreff",
+      "message": "Nachricht",
+      "categories": {
+        "general": "Allgemeine Frage",
+        "technical": "Technische Frage",
+        "cooperation": "Kooperation",
+        "feedback": "Feedback",
+        "licensing": "Lizenz",
+        "other": "Etwas anderes"
+      },
+      "honeypot": "Dieses Feld leer lassen",
+      "send": "Nachricht senden",
+      "sending": "Wird gesendet",
+      "sentTitle": "Nachricht gesendet",
+      "sentText": "Danke. Die Antwort kommt an deine E-Mail-Adresse.",
+      "again": "Noch eine Nachricht schreiben",
+      "fields": {
+        "required": "Bitte fülle dieses Feld aus.",
+        "email": "Das ist keine gültige E-Mail-Adresse, zum Beispiel name@example.org.",
+        "tooLong": "Dieser Text ist zu lang.",
+        "tooShort": "Bitte schreib mindestens 10 Zeichen.",
+        "invalid": "Dieses Feld enthält Zeichen, die hier nicht möglich sind."
+      },
+      "errors": {
+        "invalid": "Bitte prüfe die markierten Felder.",
+        "tooLarge": "Die Nachricht ist zu groß. Bitte kürze sie.",
+        "rateLimited": "Zu viele Nachrichten in kurzer Zeit. Bitte versuch es später noch einmal.",
+        "unavailable": "Diese Website kann im Moment keine E-Mails senden. Bitte nutze stattdessen GitHub.",
+        "forbidden": "Die Anfrage wurde abgelehnt. Bitte lade die Seite neu und versuch es noch einmal.",
+        "failed": "Die Nachricht konnte nicht gesendet werden. Dein Text ist noch da. Bitte versuch es später noch einmal.",
+        "offline": "Keine Verbindung. Dein Text ist noch da. Bitte versuch es noch einmal."
+      }
+    }
+  },
+  "legal": {
+    "missing": "Noch zu ergänzen",
+    "missingTitle": "Diese Seite ist noch nicht vollständig",
+    "missingText": "Wer diese Website betreibt, muss die markierten Angaben noch ergänzen.",
+    "fields": {
+      "name": "Name",
+      "street": "Straße und Hausnummer",
+      "city": "Postleitzahl und Ort",
+      "country": "Land",
+      "email": "E-Mail",
+      "phone": "Telefon",
+      "vatId": "Umsatzsteuer-ID",
+      "hosting": "Hosting-Anbieter",
+      "logDays": "Tage, die Zugriffsprotokolle bleiben",
+      "legalNotes": "Rechtsgrundlagen, deine Rechte und Aufsichtsbehörde"
+    },
+    "imprintTitle": "Impressum",
+    "imprintWho": "Verantwortlich für diese Website",
+    "imprintContact": "Kontakt",
+    "imprintProject": "Zum Projekt",
+    "imprintProjectText": "Diese Website stellt die Software OUTFITNOISE vor. Für eine Installation von OUTFITNOISE sind die Menschen selbst verantwortlich, die sie betreiben."
+  },
+  "privacy": {
+    "title": "Datenschutzerklärung",
+    "lead": "Diese Seite betrifft nur diese Website. Hier gibt es keine Konten, keine Cookies, keine Analyse und keine Werbung. Für eine Installation der App ist verantwortlich, wer sie betreibt.",
+    "controllerTitle": "Wer verantwortlich ist",
+    "visitTitle": "Wenn du diese Website besuchst",
+    "visitText": "Dein Browser sendet IP-Adresse, aufgerufene Seite, Uhrzeit und Angaben über sich selbst. Der Server braucht das, um die Seite auszuliefern. Die Website selbst schreibt kein Zugriffsprotokoll und bildet kein Profil. Server und Proxy können für Betrieb und Sicherheit Zugriffsprotokolle führen.",
+    "languageText": "Öffnest du eine Adresse ohne Sprache, liest die Website einmal die Sprache deines Browsers, um Deutsch oder Englisch zu wählen. Gespeichert wird das nicht.",
+    "contactTitle": "Wenn du uns schreibst",
+    "contactText": "Das Kontaktformular verarbeitet Name, E-Mail-Adresse, Thema, Betreff, Nachricht und die Sprache der Seite. Sie werden als E-Mail über den eingerichteten Mailserver verschickt und liegen dann im Postfach der verantwortlichen Person. Die Website speichert die Nachricht nicht und protokolliert ihren Inhalt nicht.",
+    "contactLimit": "Gegen Missbrauch zählt der Server Nachrichten pro IP-Adresse und erkennt doppelt gesendete Nachrichten. Dafür behält er nur gesalzene Hashwerte im Arbeitsspeicher. Abgelaufene verschwinden mit der nächsten Nachricht, alle mit einem Neustart.",
+    "storageTitle": "Was dein Browser speichert",
+    "storageText": "Einen Eintrag, und nur, wenn du ein Theme wählst. Er wird nicht an den Server gesendet. Du kannst ihn jederzeit in deinem Browser löschen.",
+    "storageTable": {
+      "name": "Name",
+      "kind": "Art",
+      "purpose": "Zweck",
+      "duration": "Dauer",
+      "kindValue": "Lokaler Speicher (Local Storage)",
+      "purposeValue": "Merkt sich Theme und Helligkeit, zum Beispiel „earth.light“.",
+      "durationValue": "Bis du ihn löschst"
+    },
+    "thirdTitle": "Andere Dienste",
+    "thirdText": "Schriften, Bilder und Skripte kommen von diesem Server. Von anderen Firmen wird nichts geladen. Links zu GitHub öffnen GitHub erst, wenn du sie anklickst. Dann gelten die Regeln von GitHub.",
+    "rightsTitle": "Rechtsgrundlagen und deine Rechte"
+  },
+  "notFound": {
+    "title": "Nicht in diesem Schrank",
+    "text": "Diese Seite gibt es nicht, oder sie hängt jetzt woanders.",
+    "home": "Zur Startseite",
+    "features": "Funktionen ansehen"
+  },
+  "error": {
+    "title": "Da ist etwas gerissen",
+    "text": "Die Seite konnte nicht angezeigt werden. Bitte versuch es noch einmal.",
+    "retry": "Nochmal versuchen"
+  }
+}

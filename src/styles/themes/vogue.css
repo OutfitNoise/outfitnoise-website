@@ -1,0 +1,70 @@
+/* VOGUE, "Quiet Luxury": paper, ink and a little gold. Fine lines and space do the work, not boxes. */
+[data-theme="vogue"] {
+  --background: light-dark(#f8f6f2, #141310);
+  --background-secondary: light-dark(#f0ece5, #1b1915);
+  --surface: light-dark(#ffffff, #24211c);
+  --surface-raised: light-dark(#fcfbf8, #2c2822);
+  --surface-hover: light-dark(#ece7dd, #373229);
+  --surface-active: light-dark(#e2dbce, #433d32);
+  --foreground: light-dark(#191816, #f8f4eb);
+  --foreground-secondary: light-dark(#45403a, #dcd4c5);
+  --muted-foreground: light-dark(#665f57, #bdb19f);
+  --primary: light-dark(#715832, #d4b886);
+  --primary-foreground: light-dark(#ffffff, #201a10);
+  --primary-hover: light-dark(#5f4928, #dfc79c);
+  --primary-active: light-dark(#4d3b1f, #c4a773);
+  --secondary: light-dark(#e9e3d8, #373127);
+  --secondary-foreground: var(--foreground);
+  --accent: light-dark(#b39a70, #c0a374);
+  --accent-foreground: light-dark(#191816, #201a10);
+  --border: light-dark(#dcd5c9, #40382e);
+  --border-subtle: light-dark(#e9e4da, #322d25);
+  --border-strong: light-dark(#b3a894, #6b604f);
+  --input: light-dark(#857b6d, #8d816f);
+  --success: light-dark(#3d6343, #a3c9a6);
+  --warning: light-dark(#7a5514, #e0bd7a);
+  --destructive: light-dark(#97301f, #f0a08f);
+  --info: light-dark(#3f5b78, #a9c0d8);
+  --image-background: light-dark(#eae5db, #d8d1c3);
+  --image-foreground: #191816;
+  --navigation-background: var(--background);
+
+  --font-display: "Cormorant Garamond", "Cormorant Garamond Fallback", Garamond, Georgia, serif;
+  --font-body: "Manrope", "Manrope Fallback", system-ui, sans-serif;
+  --display-weight: 500;
+  --heading-weight: 600;
+  --label-weight: 500;
+  --button-weight: 500;
+  --navigation-weight: 500;
+  --display-letter-spacing: -0.02em;
+  --button-letter-spacing: 0.05em;
+  --metadata-letter-spacing: 0.04em;
+  --heading-line-height: 1.12;
+  --display-scale: 1.02;
+  --heading-scale: 1.05;
+  --label-size: 0.9375rem;
+  --button-transform: uppercase;
+  --navigation-transform: uppercase;
+  --metadata-transform: uppercase;
+
+  --radius-card: 2px;
+  --radius-button: 2px;
+  --radius-input: 2px;
+  --radius-dialog: 4px;
+  --radius-badge: 2px;
+  --radius-image: 0px;
+  --shadow-sm: 0 1px 2px light-dark(#19181614, #00000059);
+  --shadow-md: 0 8px 24px light-dark(#19181614, #00000059);
+  --shadow-lg: 0 24px 64px light-dark(#19181626, #00000080);
+  --icon-stroke: 1.4;
+  --motion-fast: 200ms;
+  --motion-normal: 250ms;
+  --motion-slow: 300ms;
+  --motion-easing: cubic-bezier(0.4, 0, 0.1, 1);
+  --motion-press-scale: 1;
+  /* A hairline of gold under the title. */
+  --ornament-image: linear-gradient(#000, #000);
+  --ornament-width: 4rem;
+  --ornament-height: 1px;
+  --ornament-color: var(--accent);
+}

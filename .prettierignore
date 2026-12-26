@@ -1,0 +1,9 @@
+.next/
+pnpm-lock.yaml
+public/
+next-env.d.ts
+playwright-report/
+test-results/
+# Copied from the app without a change
+src/styles/themes/
+.data/

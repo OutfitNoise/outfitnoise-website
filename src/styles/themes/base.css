@@ -1,0 +1,91 @@
+/* What a theme gets when it says nothing itself. Everything here points to another token or is neutral, so no colour stands in this file.
+   A theme is switched on by two attributes on one element: data-theme (which one) and data-mode (light, dark, system).
+   Colours are written once as light-dark(light, dark). The browser picks by color-scheme, so "system" follows the device without a script. */
+[data-mode="light"] { color-scheme: light; }
+[data-mode="dark"] { color-scheme: dark; }
+[data-mode="system"] { color-scheme: light dark; }
+
+[data-theme] {
+  --muted: var(--surface);
+  --surface-disabled: var(--surface-active);
+  --card: var(--surface);
+  --card-foreground: var(--foreground);
+  --popover: var(--surface);
+  --popover-foreground: var(--foreground);
+  --selected: var(--foreground);
+  --selected-foreground: var(--background);
+  --ring: var(--foreground);
+  --success-foreground: var(--background);
+  --warning-foreground: var(--background);
+  --destructive-foreground: var(--background);
+  --info-foreground: var(--background);
+  --overlay: color-mix(in srgb, var(--background) 75%, transparent);
+  --skeleton: var(--surface-active);
+  --selection: var(--primary);
+  --selection-foreground: var(--primary-foreground);
+  --navigation-background: var(--background-secondary);
+  --navigation-foreground: var(--foreground);
+  --navigation-active: var(--navigation-background);
+  --navigation-active-foreground: var(--navigation-foreground);
+  --navigation-muted: var(--muted-foreground);
+  --navigation-border: var(--border);
+  --navigation-marker: var(--primary);
+  --sidebar-background: var(--navigation-background);
+  --sidebar-foreground: var(--navigation-foreground);
+  --sidebar-active: var(--sidebar-background);
+  --sidebar-border: var(--navigation-border);
+  --quick-action-background: var(--primary);
+  --quick-action-foreground: var(--primary-foreground);
+  --quick-action-radius: var(--radius-button);
+  --quick-action-shadow: var(--shadow-button);
+  --brand-mark: var(--primary);
+  --brand-word: var(--foreground);
+  --ornament-color: var(--primary);
+  --chart-1: var(--primary);
+  --chart-2: var(--info);
+  --chart-3: var(--success);
+  --chart-4: var(--warning);
+  --chart-5: var(--foreground-secondary);
+
+  --font-heading: var(--font-display);
+  --font-navigation: var(--font-body);
+  --font-button: var(--font-body);
+  --font-metadata: var(--font-body);
+  --body-weight: 400;
+  --label-weight: 600;
+  --body-line-height: 1.5;
+  --display-letter-spacing: 0em;
+  --heading-letter-spacing: 0em;
+  --button-letter-spacing: 0em;
+  --metadata-letter-spacing: 0.025em;
+  --label-size: 1rem;
+  --heading-transform: none;
+  --button-transform: none;
+  --navigation-transform: none;
+  --metadata-transform: none;
+
+  --radius-popover: var(--radius-card);
+  --radius-tooltip: var(--radius-badge);
+  --radius-sheet: var(--radius-dialog);
+  --radius-avatar: var(--radius-image);
+  --shadow-sm: 0 0 #0000;
+  --shadow-md: var(--shadow-sm);
+  --shadow-lg: var(--shadow-md);
+  --shadow-card: 0 0 #0000;
+  --shadow-button: 0 0 #0000;
+  --shadow-dialog: var(--shadow-lg);
+  --shadow-navigation: 0 0 #0000;
+  --shadow-image: 0 0 #0000;
+  --border-width: 1px;
+  --divider-width: 1px;
+  --focus-ring-width: 3px;
+  --focus-ring-offset: 2px;
+  --icon-stroke: 2;
+  --motion-easing: cubic-bezier(0.22, 1, 0.36, 1);
+  --motion-hover-scale: 1;
+  --motion-press-scale: 0.98;
+  --page-texture: none;
+  --ornament-image: none;
+  --ornament-width: 0px;
+  --ornament-height: 0px;
+}

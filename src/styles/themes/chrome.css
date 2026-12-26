@@ -1,0 +1,79 @@
+/* CHROME, "Digital Identity": violet night, cyan edges, a faint grid. Effects stay at the edges, never behind text. */
+[data-theme="chrome"] {
+  --background: light-dark(#f3f2fc, #101019);
+  --background-secondary: light-dark(#ebe9f8, #151521);
+  --surface: light-dark(#ffffff, #1b1b2b);
+  --surface-raised: light-dark(#f9f8ff, #25253a);
+  --surface-hover: light-dark(#e2dff5, #303047);
+  --surface-active: light-dark(#d6d1ec, #3c3c57);
+  --foreground: light-dark(#18172b, #f1f1ff);
+  --foreground-secondary: light-dark(#403d5c, #cfcfe6);
+  --muted-foreground: light-dark(#5c5975, #aaaac7);
+  --primary: light-dark(#6343bd, #b6a0ff);
+  --primary-foreground: light-dark(#ffffff, #171025);
+  --primary-hover: light-dark(#5437a6, #c6b5ff);
+  --primary-active: light-dark(#452c8c, #a28af2);
+  --secondary: light-dark(#087d85, #77e8ec);
+  --secondary-foreground: light-dark(#ffffff, #10212a);
+  --accent: light-dark(#8c45b5, #d69bff);
+  --accent-foreground: light-dark(#ffffff, #171025);
+  --selected: var(--primary);
+  --selected-foreground: var(--primary-foreground);
+  --border: light-dark(#d6d1ec, #393952);
+  --border-subtle: light-dark(#e6e3f5, #2b2b40);
+  --border-strong: light-dark(#a9a2cd, #63638a);
+  --input: light-dark(#7d78a0, #7d7da6);
+  --ring: light-dark(#087d85, #77e8ec);
+  --success: light-dark(#13694a, #7fe0b0);
+  --warning: light-dark(#7a5200, #f2c66d);
+  --destructive: light-dark(#b01f4b, #ff93ab);
+  --info: light-dark(#0b6d87, #7fd4f5);
+  --image-background: light-dark(#e4e2f0, #d3d1e2);
+  --image-foreground: #18172b;
+  --navigation-active-foreground: light-dark(#5437a6, #c6b5ff);
+  --navigation-marker: var(--secondary);
+  --navigation-active: light-dark(#dcd7f3, #2a2542);
+  --sidebar-active: var(--navigation-active);
+  --chart-2: var(--secondary);
+
+  --font-display: "Space Grotesk", "Space Grotesk Fallback", system-ui, sans-serif;
+  --font-body: "Sora", "Sora Fallback", system-ui, sans-serif;
+  --font-metadata: "JetBrains Mono", "JetBrains Mono Fallback", ui-monospace, monospace;
+  --display-weight: 700;
+  --heading-weight: 600;
+  --button-weight: 600;
+  --navigation-weight: 500;
+  --display-letter-spacing: -0.035em;
+  --heading-letter-spacing: -0.015em;
+  --heading-line-height: 1.15;
+  --display-scale: 0.8;
+  --heading-scale: 0.86;
+  --label-size: 0.9375rem;
+  --metadata-letter-spacing: 0em;
+  --metadata-transform: uppercase;
+
+  --radius-card: 10px;
+  --radius-button: 8px;
+  --radius-input: 8px;
+  --radius-dialog: 14px;
+  --radius-badge: 6px;
+  --radius-image: 8px;
+  --shadow-sm: 0 0 0 1px light-dark(#6343bd1f, #b6a0ff26);
+  --shadow-md: 0 6px 20px light-dark(#6343bd24, #00000080);
+  --shadow-lg: 0 16px 56px light-dark(#6343bd33, #000000a6);
+  /* A cyan edge, two pixels off. */
+  --shadow-button: 2px 2px 0 light-dark(#087d85, #3aa9ae);
+  --shadow-dialog: var(--shadow-lg), 0 0 0 1px light-dark(#6343bd33, #b6a0ff40);
+  --quick-action-shadow: 2px 2px 0 light-dark(#087d85, #3aa9ae), 0 0 18px light-dark(#6343bd33, #b6a0ff4d);
+  --icon-stroke: 1.75;
+  --motion-fast: 120ms;
+  --motion-normal: 160ms;
+  --motion-slow: 220ms;
+  --motion-easing: cubic-bezier(0.2, 0.9, 0.2, 1);
+  --page-texture: linear-gradient(light-dark(#6343bd0d, #b6a0ff0d) 1px, transparent 1px) 0 0 / 32px 32px, linear-gradient(90deg, light-dark(#6343bd0d, #b6a0ff0d) 1px, transparent 1px) 0 0 / 32px 32px;
+  /* An orbit. */
+  --ornament-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 72 18' fill='none' stroke='%23000' stroke-width='1.4'%3E%3Cellipse cx='14' cy='9' rx='12' ry='5' transform='rotate(-18 14 9)'/%3E%3Ccircle cx='14' cy='9' r='3' fill='%23000' stroke='none'/%3E%3Cpath d='M32 9h28M64 9h6'/%3E%3C/svg%3E");
+  --ornament-width: 4.5rem;
+  --ornament-height: 1.125rem;
+  --ornament-color: var(--secondary);
+}
