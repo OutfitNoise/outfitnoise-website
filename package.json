@@ -5,7 +5,7 @@
   "description": "The project website of OUTFITNOISE, the self-hosted digital wardrobe",
   "license": "AGPL-3.0-only",
   "type": "module",
-  "packageManager": "pnpm@11.4.0",
+  "packageManager": "pnpm@11.29.1",
   "engines": {
     "node": "24.x"
   },

@@ -20,6 +20,8 @@ Select `outfitnoise-website`. For a private repository, use a GitHub App or a de
 
 **Build pack**: Railpack. Later, the choice is under **General > Build pipeline > Build strategy**. The server needs Docker Buildx.
 
+`railpack.json` sets one thing: the finished image starts from the newest `railpack-runtime`. Without it, Railpack uses the one from the day of its own release, and the security updates of Debian since then are missing.
+
 ## 5. Application type
 
 **Output type**: **Web application**, later called **Site type: Dynamic**. Do not choose a static site: the contact form and the choice of the language need a server.
@@ -120,7 +122,16 @@ GitHub offers these rules for public repositories. Private ones need a paid plan
 5. A message from `/en/contact` arrives, and "Reply" goes to the address in the form.
 6. `/en/imprint` and `/en/privacy` have no "To be completed" any more.
 
-## 19. Problems
+## 19. Security findings in Coolify
+
+Coolify lists the known vulnerabilities of the image. What you can do depends on where the package comes from:
+
+- **Packages of Debian**, such as `libc6` or `openssl`: deploy again. If the list stays the same, wait for a new `railpack-runtime`.
+- **`tar` or `undici` below `/mise/installs/pnpm`**: raise `packageManager` in `package.json`.
+- **`tar` below `/mise/installs/node`**: it belongs to npm, which comes with Node.js. The website never calls npm. A new Node.js brings the update.
+- **Packages of the website**: `pnpm audit --prod` shows them.
+
+## 20. Problems
 
 | What you see                                            | Cause and solution                                                                                                                                  |
 | ------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------- |
