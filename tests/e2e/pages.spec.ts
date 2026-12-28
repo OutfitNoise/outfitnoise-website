@@ -26,6 +26,16 @@ for (const [locale, messages] of Object.entries({ en, de }))
       await expectAccessible(page);
     });
 
+for (const locale of ["en", "de"])
+  test(`text at 200 % fits on every page of /${locale}`, async ({ page }, info) => {
+    test.skip(info.project.name !== "mobile", "Only a phone gets too narrow");
+    for (const path of PATHS) {
+      await page.goto(`/${locale}${path}`);
+      await page.evaluate(() => (document.documentElement.style.fontSize = "200%"));
+      await test.step(path || "/", () => expectNoOverflow(page));
+    }
+  });
+
 test("every link inside the website works", async ({ page, request }, info) => {
   test.skip(info.project.name !== "desktop", "The links are the same on both sizes");
   const found = new Set<string>();

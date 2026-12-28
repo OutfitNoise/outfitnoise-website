@@ -15,7 +15,12 @@ export function ThemeChoices({ texts, rail }: { texts: Texts; /** Tall labels th
     <div
       role="group"
       aria-label={texts.title}
-      className={cn("grid gap-3", rail ? "grid-cols-2 border-t-4 border-ink sm:grid-cols-3 lg:grid-cols-6 lg:gap-4" : "grid-cols-2")}
+      className={cn(
+        "grid gap-3",
+        rail
+          ? "grid-cols-[repeat(auto-fit,minmax(min(100%,8.5rem),1fr))] border-t-4 border-ink sm:grid-cols-3 lg:grid-cols-6 lg:gap-4"
+          : "grid-cols-2",
+      )}
     >
       {THEME_IDS.map((id) => {
         const active = id === theme;

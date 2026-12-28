@@ -34,7 +34,7 @@ export default async function ThemesPage() {
             sizes="(max-width: 1439px) 82vw, 1100px"
             className="shadow-lg max-md:hidden"
           />
-          <div className="mx-auto w-64 md:absolute md:right-0 md:-bottom-8 md:w-[22%]">
+          <div className="mx-auto w-64 max-w-full md:absolute md:right-0 md:-bottom-8 md:w-[22%]">
             <ThemeFollowingShot
               size="mobile"
               alt={m.shots.today}
@@ -61,7 +61,7 @@ export default async function ThemesPage() {
             aria-labelledby={`${id}-name`}
             className="border-t border-line-strong"
           >
-            <div className="page section grid gap-12 lg:grid-cols-2 lg:gap-16">
+            <div className="page section grid grid-cols-1 gap-12 lg:grid-cols-2 lg:gap-16">
               <div className={cn(i % 2 && "lg:order-2")}>
                 <h3 id={`${id}-name`} translate="no" className="ornament type-display text-display">
                   {name}
@@ -75,9 +75,9 @@ export default async function ThemesPage() {
                 <h4 className="mt-10 meta text-muted">{texts.fonts}</h4>
                 <dl className="mt-2 border-t border-line">
                   {(Object.keys(FAMILY) as (keyof typeof FAMILY)[]).map((role) => (
-                    <div key={role} className="grid grid-cols-[9rem_1fr] items-baseline gap-3 border-b border-line py-3">
-                      <dt className="text-small text-secondary">{texts.roles[role]}</dt>
-                      <dd translate="no" className={cn("text-sub", FAMILY[role])}>
+                    <div key={role} className="flex flex-wrap items-baseline gap-x-3 border-b border-line py-3">
+                      <dt className="w-36 text-small text-secondary">{texts.roles[role]}</dt>
+                      <dd translate="no" className={cn("min-w-0 flex-1 basis-32 text-sub", FAMILY[role])}>
                         {fonts[role]}
                       </dd>
                     </div>
