@@ -24,8 +24,8 @@ export function DiscordCard({
       data-tile
       className={cn("@container overflow-hidden rounded-image bg-tile text-on-tile shadow-image", className)}
     >
-      <div className="grid items-center gap-8 p-6 @md:p-8 @3xl:grid-cols-[1fr_auto] @3xl:gap-16 @3xl:px-14 @3xl:py-10">
-        <div className="relative mx-auto w-44 @3xl:order-last @3xl:w-60">
+      <div className="grid grid-cols-1 items-center gap-8 p-6 @md:p-8 @3xl:grid-cols-[1fr_auto] @3xl:gap-16 @3xl:px-14 @3xl:py-10">
+        <div className="relative mx-auto w-44 max-w-full @3xl:order-last @3xl:w-60">
           <Piece id="tee" sizes="240px" className="w-full rotate-6" />
           <span className="absolute -bottom-3 -left-8 flex size-20 -rotate-12 items-center justify-center rounded-avatar bg-primary text-on-primary shadow-lg @3xl:size-24">
             <DiscordMark className="size-11 @3xl:size-14" />
