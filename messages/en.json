@@ -75,46 +75,70 @@
   },
   "meta": {
     "home": {
-      "title": "OUTFITNOISE: the digital wardrobe you host yourself",
-      "description": "Organize your clothes, explore combinations and get outfit feedback with AI. Self-hosted, open source, in English and German."
+      "title": "Digital wardrobe app with AI, open source | OUTFITNOISE",
+      "description": "The wardrobe app for your own server: add clothes from a photo, get outfits for every day and feedback from AI. Free, open source and without a subscription."
     },
     "features": {
-      "title": "Features",
-      "description": "What OUTFITNOISE does: closet, recognition from photos, outfit scan, ratings, daily looks, style profile and more, with real screenshots."
+      "title": "Wardrobe app features: outfits, AI, ratings",
+      "description": "Recognize clothes from a photo, plan outfits for the weather and the occasion, get your looks rated and keep your style: all features with real screenshots."
     },
     "themes": {
-      "title": "Six themes, light and dark",
-      "description": "NOISE, BLUSH, VOGUE, PURE, EARTH and CHROME. Try each theme live on this website and compare them side by side."
+      "title": "Six themes for your digital wardrobe app",
+      "description": "NOISE, BLUSH, VOGUE, PURE, EARTH and CHROME, each in light and dark. Try every theme live on this page and compare all of them side by side."
     },
     "selfHosting": {
-      "title": "Self-hosting",
-      "description": "What you need to run OUTFITNOISE on your own server: requirements, installation, AI providers, storage and backups."
+      "title": "Self-host your wardrobe app with Docker",
+      "description": "Install OUTFITNOISE on your own server: requirements, Docker Compose or Coolify, AI providers such as OpenAI or Ollama, updates and backups."
     },
     "community": {
-      "title": "Community",
-      "description": "Report bugs, suggest ideas, translate or build a theme. How to take part in OUTFITNOISE and what the license allows."
+      "title": "Open source: how to contribute and AGPLv3",
+      "description": "Report bugs, suggest ideas, translate or build a theme: how to take part in the open source app OUTFITNOISE, on GitHub and on Discord."
     },
     "faq": {
-      "title": "Frequently asked questions",
-      "description": "Cost, hosting, AI providers, photos, privacy and license: short answers about OUTFITNOISE."
+      "title": "Questions about cost, AI and privacy",
+      "description": "Is OUTFITNOISE free? Do you need an API key? Where are your photos stored? Short answers about hosting, AI providers, cost, privacy and the license."
     },
     "contact": {
-      "title": "Contact",
-      "description": "Write to the OUTFITNOISE project. Bugs and feature ideas are best placed on GitHub."
+      "title": "Contact the project",
+      "description": "Questions about OUTFITNOISE, the license or working together? Send us a message. Bugs and feature ideas are best placed on GitHub."
     },
     "imprint": {
       "title": "Legal notice",
-      "description": "Who is responsible for this website."
+      "description": "Legal notice of the OUTFITNOISE website: who is responsible for the content and how to reach us."
     },
     "privacy": {
       "title": "Privacy policy",
-      "description": "Which data this website processes and what your browser stores."
+      "description": "Privacy on the OUTFITNOISE website: which data it processes, what your browser stores and which rights you have. Without tracking."
     },
     "notFound": "Page not found",
-    "socialAlt": "The OUTFITNOISE logo next to garments from the app, with the line: Your wardrobe. Your rules. Your noise."
+    "social": {
+      "home": {
+        "alt": "The app OUTFITNOISE on a phone between a jacket and a sneaker, with the line: Your wardrobe. Your rules. Your noise."
+      },
+      "features": {
+        "lines": ["Closet.", "Looks.", "Feedback."],
+        "alt": "Two phones show the closet and the details of a pair of trousers in OUTFITNOISE, with the line: Closet. Looks. Feedback."
+      },
+      "themes": {
+        "lines": ["Six themes.", "Light and", "dark."],
+        "alt": "Three phones show OUTFITNOISE in the themes BLUSH, NOISE and EARTH, with the line: Six themes. Light and dark."
+      },
+      "selfHosting": {
+        "lines": ["Your server.", "Your", "wardrobe."],
+        "alt": "A terminal with the commands of the installation, with the line: Your server. Your wardrobe."
+      },
+      "community": {
+        "lines": ["Open source.", "Make some", "noise."],
+        "alt": "A T-shirt with the marks of GitHub and Discord, with the line: Open source. Make some noise."
+      },
+      "faq": {
+        "lines": ["Short", "questions.", "Short answers."],
+        "alt": "Two phones show the chat and an outfit rating in OUTFITNOISE, with the line: Short questions. Short answers."
+      }
+    }
   },
   "shots": {
-    "today": "The app's Today page: a look of rain jacket, sweater, navy trousers and boots, with two alternatives.",
+    "today": "The app's Today page: a look of rain jacket, sweater, shirt, navy trousers and boots, with two alternatives.",
     "closet": "The closet: a grid of cut-out garments with search, filters and categories.",
     "item": "Navy wool trousers in detail, with colour, type, material, pattern and style.",
     "rating": "An outfit rating: 8 out of 10 overall, one change that helps most and a score for each criterion.",
@@ -138,7 +162,7 @@
   },
   "home": {
     "lines": ["Your wardrobe.", "Your rules.", "Your noise."],
-    "lead": "Discover your wardrobe in a new way. Organize your clothes, explore combinations and receive personalized outfit feedback with AI.",
+    "lead": "Discover your wardrobe in a new way, with the open source app for your own server. Organize your clothes, explore combinations and receive personalized outfit feedback with AI.",
     "primary": "Host it yourself",
     "caption": "The real app with sample clothes, in the theme you choose here.",
     "showcaseTitle": "Look inside",
@@ -152,7 +176,7 @@
         "text": "One photo of a garment, or one of a whole outfit. The AI names type, colour and material, and you confirm."
       },
       {
-        "title": "Up to three looks a day",
+        "title": "Up to four looks a day",
         "text": "From your own closet, for the weather and what you have planned. Swap a piece or pin your favourite."
       },
       {
@@ -272,7 +296,7 @@
       },
       "suggestions": {
         "title": "Looks for today and tomorrow",
-        "text": "With AI, you get up to three looks for the day from your closet, for the weather, your occasion and your style. Without AI, the app suggests looks by fixed rules.",
+        "text": "With AI, you get up to four looks for the day from your closet, for the weather, your occasion and your style. Without AI, the app suggests looks by fixed rules.",
         "example": "Six degrees and rain in the morning, a client meeting, then an exhibition: rain jacket first, and at midday the sweater is enough."
       },
       "rating": {

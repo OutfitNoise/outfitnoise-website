@@ -1,6 +1,7 @@
 import { connection } from "next/server";
 import { ContactForm } from "@/components/forms/contact-form";
 import { PageHead } from "@/components/sections/page-head";
+import { JsonLd } from "@/components/ui/json-ld";
 import { ArrowLink } from "@/components/ui/links";
 import { PAGES } from "@/config/pages";
 import { LINKS } from "@/config/site";
@@ -18,6 +19,7 @@ export default async function ContactPage() {
   const c = m.contact;
   return (
     <>
+      <JsonLd page="contact" />
       <PageHead title={c.title} lead={c.lead} />
       <div className="page grid gap-14 pb-20 md:pb-28 lg:grid-cols-[7fr_4fr] lg:gap-24">
         <div>

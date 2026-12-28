@@ -1,5 +1,6 @@
 import Image from "next/image";
 import { PageHead } from "@/components/sections/page-head";
+import { JsonLd } from "@/components/ui/json-ld";
 import { ThemeFollowingShot } from "@/components/showcase/pictures";
 import { ModeChoices, ThemeChoices } from "@/components/themes/theme-choices";
 import { ThemeCompare } from "@/components/themes/theme-compare";
@@ -19,6 +20,7 @@ export default async function ThemesPage() {
   const texts = m.themesPage;
   return (
     <>
+      <JsonLd page="themes" />
       <PageHead title={texts.title} lead={texts.lead} />
       <section aria-labelledby="choose" className="page pb-16 md:pb-24">
         <div className="mb-8 flex flex-wrap items-end justify-between gap-4">

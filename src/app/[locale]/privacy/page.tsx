@@ -1,3 +1,4 @@
+import { JsonLd } from "@/components/ui/json-ld";
 import type { ReactNode } from "react";
 import { Missing, OwnerField, OwnerNotice } from "@/components/sections/owner-field";
 import { legalComplete, OWNER } from "@/config/owner";
@@ -20,6 +21,7 @@ export default async function PrivacyPage() {
   const { name, kind, purpose, duration, kindValue, purposeValue, durationValue } = p.storageTable;
   return (
     <div className="page py-12 md:py-20">
+      <JsonLd page="privacy" />
       <div className="max-w-3xl">
         <h1>{p.title}</h1>
         <p className="mt-6 mb-10 text-lead text-secondary">{p.lead}</p>

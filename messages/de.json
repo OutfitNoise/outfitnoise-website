@@ -75,46 +75,70 @@
   },
   "meta": {
     "home": {
-      "title": "OUTFITNOISE: dein digitaler Kleiderschrank zum Selbsthosten",
-      "description": "Kleidung ordnen, Kombinationen entdecken und Outfit-Feedback mit KI bekommen. Selbst gehostet, Open Source, auf Deutsch und Englisch."
+      "title": "Digitaler Kleiderschrank mit KI, Open Source | OUTFITNOISE",
+      "description": "Die Kleiderschrank-App für deinen eigenen Server: Kleidung per Foto erfassen, Outfits für jeden Tag und Feedback mit KI. Kostenlos, Open Source, ohne Abo."
     },
     "features": {
-      "title": "Funktionen",
-      "description": "Was OUTFITNOISE kann: Schrank, Erkennung aus Fotos, Outfit-Scan, Bewertungen, Looks für jeden Tag, Stilprofil und mehr, mit echten Screenshots."
+      "title": "Funktionen der Kleiderschrank-App mit KI",
+      "description": "Kleidung per Foto erkennen, Outfits nach Wetter und Anlass planen, Looks bewerten lassen, den eigenen Stil festhalten: alle Funktionen mit echten Screenshots."
     },
     "themes": {
-      "title": "Sechs Themes, hell und dunkel",
-      "description": "NOISE, BLUSH, VOGUE, PURE, EARTH und CHROME. Probiere jedes Theme direkt auf dieser Website aus und vergleiche alle."
+      "title": "Sechs Themes für deine Kleiderschrank-App",
+      "description": "NOISE, BLUSH, VOGUE, PURE, EARTH und CHROME, jeweils hell und dunkel. Probiere jedes Theme direkt auf dieser Seite aus und vergleiche alle nebeneinander."
     },
     "selfHosting": {
-      "title": "Self-Hosting",
-      "description": "Was du brauchst, um OUTFITNOISE auf deinem Server zu betreiben: Voraussetzungen, Installation, KI-Anbieter, Speicher und Backups."
+      "title": "Kleiderschrank-App selbst hosten mit Docker",
+      "description": "OUTFITNOISE auf dem eigenen Server installieren: Voraussetzungen, Docker Compose oder Coolify, KI-Anbieter wie OpenAI oder Ollama, Updates und Backups."
     },
     "community": {
-      "title": "Community",
-      "description": "Fehler melden, Ideen vorschlagen, übersetzen oder ein Theme bauen. So machst du bei OUTFITNOISE mit, und das erlaubt die Lizenz."
+      "title": "Open Source: mitmachen und Lizenz (AGPLv3)",
+      "description": "Fehler melden, Ideen vorschlagen, übersetzen oder ein Theme bauen: So machst du bei der Open-Source-App OUTFITNOISE mit, auf GitHub und auf Discord."
     },
     "faq": {
-      "title": "Häufige Fragen",
-      "description": "Kosten, Hosting, KI-Anbieter, Fotos, Datenschutz und Lizenz: kurze Antworten zu OUTFITNOISE."
+      "title": "Fragen zu Kosten, KI und Datenschutz",
+      "description": "Ist OUTFITNOISE kostenlos? Brauchst du einen API-Schlüssel? Wo liegen deine Fotos? Kurze Antworten zu Hosting, KI-Anbietern, Kosten, Datenschutz und Lizenz."
     },
     "contact": {
-      "title": "Kontakt",
-      "description": "Schreib dem Projekt OUTFITNOISE. Fehler und Ideen sind auf GitHub am besten aufgehoben."
+      "title": "Kontakt zum Projekt",
+      "description": "Fragen zu OUTFITNOISE, zur Lizenz oder zu einer Zusammenarbeit? Schreib uns eine Nachricht. Fehler und Ideen sind auf GitHub am besten aufgehoben."
     },
     "imprint": {
       "title": "Impressum",
-      "description": "Wer für diese Website verantwortlich ist."
+      "description": "Impressum der Website von OUTFITNOISE: wer für den Inhalt verantwortlich ist und wie du uns erreichst."
     },
     "privacy": {
       "title": "Datenschutzerklärung",
-      "description": "Welche Daten diese Website verarbeitet und was dein Browser speichert."
+      "description": "Datenschutz auf der Website von OUTFITNOISE: welche Daten sie verarbeitet, was dein Browser speichert und welche Rechte du hast. Ohne Tracking."
     },
     "notFound": "Seite nicht gefunden",
-    "socialAlt": "Das Logo von OUTFITNOISE neben Kleidungsstücken aus der App, mit der Zeile: Dein Schrank. Deine Regeln. Dein Noise."
+    "social": {
+      "home": {
+        "alt": "Die App OUTFITNOISE auf einem Handy, zwischen Jacke und Sneaker, mit der Zeile: Dein Schrank. Deine Regeln. Dein Noise."
+      },
+      "features": {
+        "lines": ["Schrank.", "Looks.", "Feedback."],
+        "alt": "Zwei Handys zeigen den Schrank und die Details einer Hose in OUTFITNOISE, mit der Zeile: Schrank. Looks. Feedback."
+      },
+      "themes": {
+        "lines": ["Sechs Themes.", "Hell und", "dunkel."],
+        "alt": "Drei Handys zeigen OUTFITNOISE in den Themes BLUSH, NOISE und EARTH, mit der Zeile: Sechs Themes. Hell und dunkel."
+      },
+      "selfHosting": {
+        "lines": ["Dein Server.", "Dein", "Schrank."],
+        "alt": "Ein Terminal mit den Befehlen der Installation, mit der Zeile: Dein Server. Dein Schrank."
+      },
+      "community": {
+        "lines": ["Open Source.", "Mach", "Lärm."],
+        "alt": "Ein T-Shirt mit den Zeichen von GitHub und Discord, mit der Zeile: Open Source. Mach Lärm."
+      },
+      "faq": {
+        "lines": ["Kurz gefragt.", "Kurz", "erklärt."],
+        "alt": "Zwei Handys zeigen den Chat und eine Outfit-Bewertung in OUTFITNOISE, mit der Zeile: Kurz gefragt. Kurz erklärt."
+      }
+    }
   },
   "shots": {
-    "today": "Die Seite Heute der App: ein Look aus Regenjacke, Pullover, dunkelblauer Hose und Stiefeln, daneben zwei Alternativen.",
+    "today": "Die Seite Heute der App: ein Look aus Regenjacke, Pullover, Hemd, dunkelblauer Hose und Stiefeln, daneben zwei Alternativen.",
     "closet": "Der Schrank: freigestellte Kleidungsstücke im Raster mit Suche, Filtern und Kategorien.",
     "item": "Eine dunkelblaue Wollhose im Detail, mit Farbe, Art, Material, Muster und Stil.",
     "rating": "Eine Outfit-Bewertung: insgesamt 8 von 10, die wichtigste Änderung und Punkte für jedes Kriterium.",
@@ -138,7 +162,7 @@
   },
   "home": {
     "lines": ["Dein Schrank.", "Deine Regeln.", "Dein Noise."],
-    "lead": "Entdecke deinen Kleiderschrank neu. Ordne deine Kleidung, probiere Kombinationen aus und erhalte persönliches Outfit-Feedback mit KI.",
+    "lead": "Entdecke deinen Kleiderschrank neu, mit der Open-Source-App für deinen eigenen Server. Ordne deine Kleidung, probiere Kombinationen aus und erhalte persönliches Outfit-Feedback mit KI.",
     "primary": "Selbst hosten",
     "caption": "Die echte App mit Beispielkleidung, im Theme, das du hier wählst.",
     "showcaseTitle": "Schau rein",
@@ -152,7 +176,7 @@
         "text": "Ein Foto von einem Teil oder von einem ganzen Outfit. Die KI erkennt Art, Farbe und Material, und du bestätigst."
       },
       {
-        "title": "Bis zu drei Looks am Tag",
+        "title": "Bis zu vier Looks am Tag",
         "text": "Aus deinem eigenen Schrank, passend zu Wetter und Plänen. Tausche ein Teil oder pinne dein Lieblingsstück an."
       },
       {
@@ -272,7 +296,7 @@
       },
       "suggestions": {
         "title": "Looks für heute und morgen",
-        "text": "Mit KI bekommst du bis zu drei Looks für den Tag aus deinem Schrank, passend zu Wetter, Anlass und Stil. Ohne KI schlägt die App Looks nach festen Regeln vor.",
+        "text": "Mit KI bekommst du bis zu vier Looks für den Tag aus deinem Schrank, passend zu Wetter, Anlass und Stil. Ohne KI schlägt die App Looks nach festen Regeln vor.",
         "example": "Morgens sechs Grad und Regen, Kundentermin, danach Ausstellung: erst die Regenjacke, mittags reicht der Pullover."
       },
       "rating": {

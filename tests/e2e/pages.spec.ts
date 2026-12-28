@@ -19,6 +19,14 @@ for (const [locale, messages] of Object.entries({ en, de }))
       expect(new URL(canonical!).pathname).toBe(`/${locale}${path}`);
       for (const l of ["en", "de"])
         expect(new URL((await page.locator(`link[rel="alternate"][hreflang="${l}"]`).getAttribute("href"))!).pathname).toBe(`/${l}${path}`);
+      // The card for a link, and structured data that search engines can read
+      const card = await page.locator('meta[property="og:image"]').getAttribute("content");
+      const picture = await page.request.get(new URL(card!).pathname);
+      expect([picture.status(), picture.headers()["content-type"]]).toEqual([200, "image/jpeg"]);
+      await expect(page.locator('meta[name="robots"]')).toHaveAttribute("content", /index.*max-image-preview:large/);
+      const [data, ...more] = await page.locator('script[type="application/ld+json"]').allTextContents();
+      expect(more).toEqual([]);
+      expect(JSON.parse(data!)["@graph"].map((node: { "@type": string }) => node["@type"])).toContain("Organization");
       // No key and no placeholder where a sentence belongs
       const text = await page.locator("body").innerText();
       expect(text).not.toMatch(/\{\w+\}|\b(?:common|nav|home|faq|legal|contact)\.[a-z]\w+/);
@@ -86,7 +94,7 @@ test("health, robots, sitemap, manifest and pictures for search and sharing", as
   expect((await request.get("/favicon.ico")).status()).toBe(200);
   await page.goto("/de");
   const image = await page.locator('meta[property="og:image"]').getAttribute("content");
-  expect((await request.get(new URL(image!).pathname)).headers()["content-type"]).toBe("image/png");
+  expect((await request.get(new URL(image!).pathname)).headers()["content-type"]).toBe("image/jpeg");
 });
 
 test("security headers are set", async ({ request }) => {

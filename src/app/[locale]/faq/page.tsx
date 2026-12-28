@@ -23,17 +23,7 @@ export default async function FaqPage() {
   const { groups, items } = m.faq;
   return (
     <>
-      <JsonLd
-        data={{
-          "@type": "FAQPage",
-          inLanguage: locale,
-          mainEntity: Object.values(items).map(({ question, answer }) => ({
-            "@type": "Question",
-            name: question,
-            acceptedAnswer: { "@type": "Answer", text: answer },
-          })),
-        }}
-      />
+      <JsonLd page="faq" />
       <PageHead title={m.faq.title} lead={m.faq.lead} />
       {(Object.keys(GROUPS) as (keyof typeof GROUPS)[]).map((group) => (
         <section key={group} aria-labelledby={`${group}-title`} className="border-t border-line-strong">

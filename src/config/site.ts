@@ -28,6 +28,7 @@ const root = (file: string) => `${GITHUB_URL}/blob/main/${file}`;
 /** Every address outside this website. All of them exist in the repository of the app, except Discord. */
 export const LINKS = {
   github: GITHUB_URL,
+  organization: GITHUB_URL.replace(/\/[^/]+$/, ""),
   issues: `${GITHUB_URL}/issues`,
   releases: `${GITHUB_URL}/releases`,
   bug: issue("bug-report"),
