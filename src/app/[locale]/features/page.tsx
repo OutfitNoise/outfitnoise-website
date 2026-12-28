@@ -1,6 +1,7 @@
 import Image from "next/image";
 import type { ReactNode } from "react";
 import { PageHead } from "@/components/sections/page-head";
+import { JsonLd } from "@/components/ui/json-ld";
 import { Terminal } from "@/components/sections/terminal";
 import { Piece, Shot, ThemeFollowingShot } from "@/components/showcase/pictures";
 import { ThemeChoices } from "@/components/themes/theme-choices";
@@ -86,6 +87,7 @@ export default async function FeaturesPage() {
   };
   return (
     <>
+      <JsonLd page="features" />
       <PageHead title={m.features.title} lead={m.features.lead}>
         <nav aria-label={m.features.contents} className="mt-8 flex flex-wrap gap-2">
           {(Object.keys(GROUPS) as (keyof typeof GROUPS)[]).map((group) => (

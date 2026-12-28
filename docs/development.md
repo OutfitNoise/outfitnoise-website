@@ -21,7 +21,7 @@ To try the contact form, copy `.env.example` to `.env.local` and enter a mail se
 | `pnpm test:e2e`                    | Browser tests against the finished build. Run `pnpm build` first, and once `pnpm exec playwright install chromium` |
 | `pnpm check:i18n`                  | Every language has every text                                                                                      |
 | `pnpm check:env`                   | Code, `.env.example` and `docs/configuration.md` name the same variables                                           |
-| `pnpm social-images`               | Draws `public/branding/social-*.png` again                                                                         |
+| `pnpm social-images`               | Draws the cards for links in `public/social` again                                                                 |
 
 ## Structure
 
@@ -51,9 +51,16 @@ To add a language:
 3. Add its screenshots in `public/screenshots/<language>`.
 4. Run `pnpm check:i18n`, `pnpm test` and `pnpm social-images`.
 
+## Search engines and links
+
+- `meta` in the messages holds the title (at most 60 characters with the name), the description (at most 160) and the texts of the cards for links. `tests/unit/seo.test.ts` checks the lengths.
+- `src/lib/metadata.ts` builds the metadata of a page, `src/lib/structured-data.ts` the structured data. Both say only what a visitor can also read. Never add ratings, numbers or prices that do not exist.
+- Six pages have a card of their own in `public/social/<language>`. The others use the one of the home page. Run `pnpm social-images` after a change. Other apps keep a card for a while, so a new picture appears late in old messages.
+- `/sitemap.xml` lists all pages with their languages and screenshots. `/llms.txt` is the website in short for AI assistants.
+
 ## Themes
 
-The style sheets in `src/styles/themes`, the fonts, the logo, the cut-out clothes and the screenshots are **copies from the app** (commit `eb3f9f5`). The website never reads the repository of the app.
+The style sheets in `src/styles/themes`, the fonts, the logo, the cut-out clothes and the screenshots are **copies from the app**. The screenshots show version 0.9.0. The website never reads the repository of the app.
 
 - `<html data-theme data-mode>` is the whole switch. Everything visible follows from the tokens, so a component never asks for a theme. Use classes such as `bg-surface`, `text-ink`, `rounded-card` and `type-display`, never a fixed colour or corner.
 - A small script in `<head>` puts on the saved theme before the first paint. The server always sends NOISE in dark.
@@ -68,7 +75,7 @@ To take over a change of the app, copy the files again and compare:
 | `public/fonts/v1`, `public/branding/mark.svg` | `public/fonts/v1`, `OUTFITNOISE.svg`                                  |
 | `public/screenshots/<language>`               | `docs/assets/screenshots/<language>`, `docs/assets/themes/<language>` |
 
-`accessories`, `ai-settings` and `invitations` in `public/screenshots` were taken from the same app version only for this website. All clothes, people and answers of the AI in the pictures are invented.
+`accessories`, `ai-settings` and `invitations` in `public/screenshots` were taken from the same app version only for this website. After new screenshots, run `node scripts/social-images.mjs`, because the cards for links show them too. All clothes, people and answers of the AI in the pictures are invented.
 
 `pnpm test` checks that colours, fonts and screenshots fit to the registry.
 

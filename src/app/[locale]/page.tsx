@@ -9,8 +9,7 @@ import { JsonLd } from "@/components/ui/json-ld";
 import { ArrowLink } from "@/components/ui/links";
 import { INSTALL_COMMANDS } from "@/config/commands";
 import { PAGES } from "@/config/pages";
-import { LINKS, SITE_URL } from "@/config/site";
-import { LOCALE_LIST } from "@/i18n/config";
+import { LINKS } from "@/config/site";
 import { getPage } from "@/i18n/server";
 import { pageMetadata } from "@/lib/metadata";
 
@@ -21,20 +20,7 @@ export default async function HomePage() {
   const to = (page: keyof typeof PAGES) => `/${locale}${PAGES[page]}`;
   return (
     <>
-      <JsonLd data={{ "@type": "WebSite", name: "OUTFITNOISE", url: SITE_URL, inLanguage: LOCALE_LIST }} />
-      <JsonLd
-        data={{
-          "@type": "SoftwareApplication",
-          name: "OUTFITNOISE",
-          description: m.meta.home.description,
-          applicationCategory: "LifestyleApplication",
-          operatingSystem: "Linux (Docker)",
-          url: `${SITE_URL}/${locale}`,
-          license: "https://www.gnu.org/licenses/agpl-3.0.html",
-          inLanguage: LOCALE_LIST,
-        }}
-      />
-
+      <JsonLd page="home" />
       <section className="relative">
         {/* The ground that the clothes lie on in the app. Here it reaches the edge of the window. */}
         <div aria-hidden className="absolute inset-y-0 right-0 hidden w-[42%] bg-tile lg:block" />
@@ -71,7 +57,7 @@ export default async function HomePage() {
             />
             <Piece id="beanie" sizes="130px" className="absolute top-[7%] right-3 w-20 rotate-12 sm:right-[14%] sm:w-28 lg:right-2" />
             <div className="relative mx-auto w-[min(60vw,17.5rem)] lg:w-[min(18rem,calc((100svh-14rem)*0.46))]">
-              <ThemeFollowingShot size="mobile" alt={m.shots.today} locale={locale} sizes="288px" className="shadow-lg" />
+              <ThemeFollowingShot first size="mobile" alt={m.shots.today} locale={locale} sizes="288px" className="shadow-lg" />
             </div>
             <figcaption className="relative mx-auto mt-5 max-w-72 text-center text-small">{m.home.caption}</figcaption>
           </figure>

@@ -1,3 +1,4 @@
+import { JsonLd } from "@/components/ui/json-ld";
 import { OwnerField, OwnerNotice } from "@/components/sections/owner-field";
 import { legalComplete } from "@/config/owner";
 import { getPage } from "@/i18n/server";
@@ -9,6 +10,7 @@ export default async function ImprintPage() {
   const { messages: m } = await getPage();
   return (
     <div className="page py-12 md:py-20">
+      <JsonLd page="imprint" />
       <div className="max-w-3xl">
         <h1 className="mb-10">{m.legal.imprintTitle}</h1>
         <OwnerNotice />

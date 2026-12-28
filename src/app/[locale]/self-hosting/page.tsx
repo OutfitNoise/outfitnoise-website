@@ -1,4 +1,5 @@
 import { PageHead } from "@/components/sections/page-head";
+import { JsonLd } from "@/components/ui/json-ld";
 import { Terminal } from "@/components/sections/terminal";
 import { ButtonLink } from "@/components/ui/button";
 import { ArrowLink } from "@/components/ui/links";
@@ -26,6 +27,7 @@ export default async function SelfHostingPage() {
   const h = m.hosting;
   return (
     <>
+      <JsonLd page="selfHosting" />
       <PageHead title={h.title} lead={h.lead}>
         <ButtonLink look="primary" size="tall" href={LINKS.installation} className="mt-8 max-w-full wrap-anywhere hyphens-auto">
           {h.guide}

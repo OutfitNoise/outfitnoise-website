@@ -1,6 +1,7 @@
 import { Check, X } from "lucide-react";
 import { DiscordCard } from "@/components/sections/discord-card";
 import { PageHead } from "@/components/sections/page-head";
+import { JsonLd } from "@/components/ui/json-ld";
 import { ArrowLink } from "@/components/ui/links";
 import { PAGES } from "@/config/pages";
 import { LINKS } from "@/config/site";
@@ -25,6 +26,7 @@ export default async function CommunityPage() {
   const c = m.community;
   return (
     <>
+      <JsonLd page="community" />
       <PageHead title={c.title} lead={c.lead} />
       <div className="page pb-14 md:pb-20">
         <DiscordCard texts={m.discord} heading="h2" />

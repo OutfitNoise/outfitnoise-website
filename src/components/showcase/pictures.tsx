@@ -2,7 +2,7 @@ import Image from "next/image";
 import { PIECES, SHOT_SIZE, shotFile, themeShotFile, type PieceId, type ShotId, type ShotSize } from "@/config/shots";
 import type { Locale } from "@/i18n/config";
 import { cn } from "@/lib/cn";
-import { THEME_IDS } from "@/themes/registry";
+import { DEFAULT_APPEARANCE, THEME_IDS } from "@/themes/registry";
 
 const FRAME = "h-auto w-full rounded-image border border-line-strong";
 
@@ -42,14 +42,19 @@ export function Shot({
   );
 }
 
-/** The Today page of the app, always in the theme of this website. See the end of src/styles/globals.css. */
+/**
+ * The Today page of the app, always in the theme of this website. See the end of src/styles/globals.css. `first`: it is the
+ * largest picture that people see at once, so the one for a first visit does not wait for the layout.
+ */
 export const ThemeFollowingShot = ({
   size,
   alt,
   locale,
   sizes,
   className,
+  first,
 }: {
+  first?: boolean;
   size: ShotSize;
   alt: string;
   locale: Locale;
@@ -67,6 +72,7 @@ export const ThemeFollowingShot = ({
         {...SHOT_SIZE[size]}
         sizes={sizes}
         quality={85}
+        {...(first && theme === DEFAULT_APPEARANCE.theme && mode === DEFAULT_APPEARANCE.mode && { preload: true, fetchPriority: "high" })}
         className={cn(FRAME, className)}
       />
     )),
