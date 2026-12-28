@@ -1,5 +1,6 @@
 import de from "../../messages/de.json" with { type: "json" };
 import en from "../../messages/en.json" with { type: "json" };
+import { LINKS } from "../../src/config/site";
 import { expect, expectAccessible, expectNoOverflow, PATHS, test } from "../support/browser";
 
 const KEYS = ["home", "features", "themes", "selfHosting", "community", "faq", "contact", "imprint", "privacy"] as const;
@@ -25,6 +26,16 @@ for (const [locale, messages] of Object.entries({ en, de }))
       await expectAccessible(page);
     });
 
+for (const locale of ["en", "de"])
+  test(`text at 200 % fits on every page of /${locale}`, async ({ page }, info) => {
+    test.skip(info.project.name !== "mobile", "Only a phone gets too narrow");
+    for (const path of PATHS) {
+      await page.goto(`/${locale}${path}`);
+      await page.evaluate(() => (document.documentElement.style.fontSize = "200%"));
+      await test.step(path || "/", () => expectNoOverflow(page));
+    }
+  });
+
 test("every link inside the website works", async ({ page, request }, info) => {
   test.skip(info.project.name !== "desktop", "The links are the same on both sizes");
   const found = new Set<string>();
@@ -38,10 +49,10 @@ test("every link inside the website works", async ({ page, request }, info) => {
   const inside = [...found].filter((href) => href.startsWith("http://localhost"));
   expect(inside.length).toBeGreaterThan(PATHS.length * 2 - 1);
   for (const href of inside) expect((await request.get(href)).status(), href).toBe(200);
-  // Every other address belongs to the repository of the app.
+  // Every other address belongs to the repository of the app, except the invitation to Discord.
   expect(
     [...found].filter((href) => !href.startsWith("http://localhost") && !href.startsWith("https://github.com/OutfitNoise/OUTFITNOISE")),
-  ).toEqual([]);
+  ).toEqual([LINKS.discord]);
 });
 
 test("unknown addresses get a page in the right language", async ({ page }) => {

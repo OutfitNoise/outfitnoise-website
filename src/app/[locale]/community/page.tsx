@@ -1,4 +1,5 @@
 import { Check, X } from "lucide-react";
+import { DiscordCard } from "@/components/sections/discord-card";
 import { PageHead } from "@/components/sections/page-head";
 import { ArrowLink } from "@/components/ui/links";
 import { PAGES } from "@/config/pages";
@@ -25,6 +26,9 @@ export default async function CommunityPage() {
   return (
     <>
       <PageHead title={c.title} lead={c.lead} />
+      <div className="page pb-14 md:pb-20">
+        <DiscordCard texts={m.discord} heading="h2" />
+      </div>
       <section aria-labelledby="ways" className="border-t border-line">
         <div className="page section">
           <h2 id="ways">{c.waysTitle}</h2>

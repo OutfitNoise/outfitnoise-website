@@ -25,7 +25,7 @@ const issue = (template: string) => `${GITHUB_URL}/issues/new?template=${templat
 const docs = (page: string) => `${site.docsUrl}/${page}.md`;
 const root = (file: string) => `${GITHUB_URL}/blob/main/${file}`;
 
-/** Every address outside this website. All of them exist in the repository of the app. */
+/** Every address outside this website. All of them exist in the repository of the app, except Discord. */
 export const LINKS = {
   github: GITHUB_URL,
   issues: `${GITHUB_URL}/issues`,
@@ -35,6 +35,7 @@ export const LINKS = {
   docsIssue: issue("documentation"),
   contributing: root("CONTRIBUTING.md"),
   license: root("LICENSE"),
+  /** This invitation has no end date. */ discord: "https://discord.gg/TGqtqbKYub",
   conduct: root("CODE_OF_CONDUCT.md"),
   security: root("SECURITY.md"),
   docs: docs("README"),

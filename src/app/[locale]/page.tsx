@@ -1,4 +1,5 @@
 import { ThemeChoices } from "@/components/themes/theme-choices";
+import { DiscordCard } from "@/components/sections/discord-card";
 import { Terminal } from "@/components/sections/terminal";
 import { Piece, Shot, ThemeFollowingShot } from "@/components/showcase/pictures";
 import { Showcase } from "@/components/showcase/showcase";
@@ -162,9 +163,7 @@ export default async function HomePage() {
               <ArrowLink href={to("community")}>{m.home.communityLink}</ArrowLink>
             </div>
           </div>
-          <div className="flex aspect-4/3 items-center justify-center rounded-image bg-tile max-md:hidden">
-            <Piece id="tee" sizes="(max-width: 1279px) 26vw, 300px" className="w-3/5" />
-          </div>
+          <DiscordCard texts={m.discord} heading="h3" />
         </div>
       </section>
     </>

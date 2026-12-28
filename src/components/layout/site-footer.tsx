@@ -13,6 +13,7 @@ export async function SiteFooter() {
       title: m.footer.project,
       links: [
         { href: LINKS.github, label: "GitHub" },
+        { href: LINKS.discord, label: "Discord" },
         { href: LINKS.docs, label: m.common.docs },
         { href: LINKS.releases, label: m.footer.releases },
         { href: LINKS.issues, label: m.footer.issues },
@@ -24,12 +25,12 @@ export async function SiteFooter() {
   ];
   return (
     <footer className="border-t border-line bg-surface pb-safe">
-      <div className="page grid gap-12 py-14 lg:grid-cols-[1.4fr_2fr] lg:py-20">
+      <div className="page grid grid-cols-1 gap-12 py-14 lg:grid-cols-[1.4fr_2fr] lg:py-20">
         <div>
-          <BrandLogo variant="stacked" className="text-[clamp(2.25rem,9vw,3.5rem)]" />
+          <BrandLogo variant="stacked" className="text-[min(clamp(2.25rem,9vw,3.5rem),11.5vw)]" />
           <p className="mt-6 max-w-sm text-secondary">{m.footer.text}</p>
         </div>
-        <div className="grid grid-cols-2 gap-8 sm:grid-cols-3">
+        <div className="grid grid-cols-[repeat(auto-fit,minmax(min(100%,7.5rem),1fr))] gap-8 sm:grid-cols-3">
           {columns.map(({ title, links }) => (
             <nav key={title} aria-label={title}>
               <p className="meta text-muted">{title}</p>

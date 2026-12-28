@@ -18,9 +18,13 @@ export async function SiteHeader() {
   return (
     <header className="sticky top-0 z-40 border-b border-line bg-background pt-safe">
       <div className="page flex h-(--header) items-center gap-2 xl:gap-4">
-        <Link href={`/${locale}`} aria-label={m.common.homeLink} className="mr-auto inline-flex min-h-11 items-center">
-          <BrandLogo variant="horizontal" decorative className="text-[1.375rem]" />
-        </Link>
+        {/* With large text on a phone there is only room for the mark. */}
+        <div className="@container min-w-11 flex-1">
+          <Link href={`/${locale}`} aria-label={m.common.homeLink} className="inline-flex min-h-11 min-w-11 items-center">
+            <BrandLogo variant="horizontal" decorative className="text-[1.375rem] @max-[10rem]:hidden" />
+            <BrandLogo variant="mark" decorative className="text-[1.375rem] @min-[10rem]:hidden" />
+          </Link>
+        </div>
         <nav aria-label={m.nav.main} className="hidden lg:flex">
           <NavLinks items={items} />
         </nav>

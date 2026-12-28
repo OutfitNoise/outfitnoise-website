@@ -27,7 +27,7 @@ export default async function SelfHostingPage() {
   return (
     <>
       <PageHead title={h.title} lead={h.lead}>
-        <ButtonLink look="primary" size="tall" href={LINKS.installation} className="mt-8">
+        <ButtonLink look="primary" size="tall" href={LINKS.installation} className="mt-8 max-w-full wrap-anywhere hyphens-auto">
           {h.guide}
         </ButtonLink>
       </PageHead>
@@ -53,12 +53,12 @@ export default async function SelfHostingPage() {
         </div>
       </section>
       <section aria-labelledby="steps" className="border-t border-line">
-        <div className="page section grid gap-12 lg:grid-cols-2 lg:gap-20">
+        <div className="page section grid grid-cols-1 gap-12 lg:grid-cols-2 lg:gap-20">
           <div>
             <h2 id="steps">{h.stepsTitle}</h2>
             <ol className="mt-10 space-y-8">
               {h.steps.map(({ title, text }, i) => (
-                <li key={title} className="grid grid-cols-[3rem_1fr]">
+                <li key={title} className="grid grid-cols-[3rem_minmax(0,1fr)]">
                   <span aria-hidden className="type-display text-heading text-primary">
                     {i + 1}
                   </span>
