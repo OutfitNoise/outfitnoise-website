@@ -530,6 +530,12 @@
     "licenseContact": "Ask about licensing",
     "conduct": "Code of conduct"
   },
+  "discord": {
+    "title": "Join us on Discord",
+    "text": "Ask about the setup, show your looks and hear about new versions.",
+    "join": "Join the server",
+    "note": "Opens Discord. Nothing is sent there before."
+  },
   "faq": {
     "title": "Questions",
     "lead": "Short answers. The long ones are in the documentation.",
@@ -696,7 +702,7 @@
       "durationValue": "Until you delete it"
     },
     "thirdTitle": "Other services",
-    "thirdText": "Fonts, pictures and scripts come from this server. Nothing is loaded from other companies. Links to GitHub open GitHub only when you select them, and then the rules of GitHub apply.",
+    "thirdText": "Fonts, pictures and scripts come from this server. Nothing is loaded from other companies. Links to GitHub and Discord open these services only when you select them, and then their rules apply.",
     "rightsTitle": "Legal bases and your rights"
   },
   "notFound": {

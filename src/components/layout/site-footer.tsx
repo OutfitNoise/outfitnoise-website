@@ -13,6 +13,7 @@ export async function SiteFooter() {
       title: m.footer.project,
       links: [
         { href: LINKS.github, label: "GitHub" },
+        { href: LINKS.discord, label: "Discord" },
         { href: LINKS.docs, label: m.common.docs },
         { href: LINKS.releases, label: m.footer.releases },
         { href: LINKS.issues, label: m.footer.issues },

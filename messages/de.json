@@ -530,6 +530,12 @@
     "licenseContact": "Zur Lizenz anfragen",
     "conduct": "Verhaltenskodex"
   },
+  "discord": {
+    "title": "Komm auf unseren Discord",
+    "text": "Frag nach, wenn die Einrichtung hakt, zeig deine Looks und erfahr von neuen Versionen.",
+    "join": "Discord beitreten",
+    "note": "Öffnet Discord. Vorher wird nichts dorthin gesendet."
+  },
   "faq": {
     "title": "Fragen",
     "lead": "Kurze Antworten. Die langen stehen in der Dokumentation.",
@@ -696,7 +702,7 @@
       "durationValue": "Bis du ihn löschst"
     },
     "thirdTitle": "Andere Dienste",
-    "thirdText": "Schriften, Bilder und Skripte kommen von diesem Server. Von anderen Firmen wird nichts geladen. Links zu GitHub öffnen GitHub erst, wenn du sie anklickst. Dann gelten die Regeln von GitHub.",
+    "thirdText": "Schriften, Bilder und Skripte kommen von diesem Server. Von anderen Firmen wird nichts geladen. Links zu GitHub und Discord öffnen diese Dienste erst, wenn du sie anklickst. Dann gelten deren Regeln.",
     "rightsTitle": "Rechtsgrundlagen und deine Rechte"
   },
   "notFound": {

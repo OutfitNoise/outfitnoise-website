@@ -32,6 +32,9 @@ export const wear = (page: Page, theme: ThemeId, mode: "light" | "dark" | "syste
   }, `${theme}.${mode}`);
 
 export async function expectNoOverflow(page: Page) {
+  // Until the font of the theme is there, the headline stands in a wider one.
+  await page.waitForLoadState();
+  await page.evaluate(() => document.fonts.ready.then(() => undefined));
   const wide = await page.evaluate(() => {
     const width = document.documentElement.clientWidth;
     const scrolls = document.documentElement.scrollWidth > width;
