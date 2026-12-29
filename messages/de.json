@@ -343,7 +343,7 @@
       },
       "providers": {
         "title": "KI deiner Wahl",
-        "text": "OpenAI, OpenRouter, Groq, Mistral oder ein lokales Modell mit Ollama oder LM Studio. Auch andere Adressen mit OpenAI-kompatibler Schnittstelle können funktionieren. Dein Schlüssel wird verschlüsselt gespeichert.",
+        "text": "OpenAI, OpenRouter, Groq, Mistral oder ein lokales Modell mit Ollama oder LM Studio. Auch andere Adressen mit OpenAI-kompatibler Schnittstelle können funktionieren. Dein Schlüssel wird verschlüsselt gespeichert. Ohne Schlüssel meldest du dich mit deinem ChatGPT Plus oder Pro an.",
         "example": "Mit Ollama auf dem eigenen Rechner verlassen Fotos dein Netzwerk nicht, auch nicht für die Erkennung."
       },
       "invites": {
@@ -427,7 +427,7 @@
       },
       {
         "title": "KI",
-        "text": "Optional: die Adresse eines Anbieters und meist ein Schlüssel. Für Fotos ist ein Modell nötig, das Bilder versteht."
+        "text": "Optional: dein ChatGPT Plus oder Pro, oder die Adresse eines Anbieters und meist ein Schlüssel. Für Fotos ist ein Modell nötig, das Bilder versteht."
       }
     ],
     "stepsTitle": "Von null zum Schrank",
@@ -612,11 +612,15 @@
       },
       "key": {
         "question": "Brauche ich einen API-Schlüssel?",
-        "answer": "Nur für KI von einem Anbieter, der einen verlangt. Lokale Modelle brauchen meist keinen. Wer die Installation betreibt, kann auch einen Schlüssel für alle anbieten."
+        "answer": "Mit ChatGPT Plus oder Pro nicht, dort meldest du dich mit deinem Konto an. Auch bei OpenRouter kannst du dich anmelden, dann legt es den Schlüssel für dich an. Andere Anbieter verlangen einen Schlüssel, lokale Modelle meist nicht. Wer die Installation betreibt, kann auch einen Schlüssel für alle anbieten."
+      },
+      "chatgpt": {
+        "question": "Kann ich mein ChatGPT-Abo nutzen?",
+        "answer": "Ja, ChatGPT Plus oder Pro. Du meldest dich einmal bei OpenAI an, am Computer oder am Telefon, und das gilt für alle deine Geräte. Die Anfragen zählen zum Limit deines Abos und brauchen kein API-Guthaben. Damit erkennt die App Kleidung, stellt Looks zusammen, bewertet Outfits, antwortet in Noise AI und sucht Produkte. Nur das Freistellen mit KI braucht weiter einen API-Schlüssel."
       },
       "cost": {
         "question": "Kostet die KI Geld?",
-        "answer": "Meistens ja. Die Rechnung kommt vom Anbieter, nicht von uns, und der Preis hängt vom Modell und von der Nutzung ab. Lokale Modelle kosten nur Strom und brauchen einen ausreichend starken Rechner."
+        "answer": "Meistens ja. Die Rechnung kommt vom Anbieter, nicht von uns, und der Preis hängt vom Modell und von der Nutzung ab. Mit ChatGPT Plus oder Pro gibt es keine Extra-Rechnung, dafür gilt das Limit deines Abos. Lokale Modelle kosten nur Strom und brauchen einen ausreichend starken Rechner."
       },
       "images": {
         "question": "Wo werden meine Bilder gespeichert?",
@@ -639,6 +643,7 @@
         "answer": "Ja. Die GNU AGPLv3 erlaubt Verkauf, bezahltes Hosting und kommerzielle Produkte. Gibst du die App weiter oder bietest du eine geänderte Version über ein Netzwerk an, musst du den Quelltext unter derselben Lizenz offenlegen. Willst du das nicht, frag nach einer gesonderten Lizenz."
       }
     },
+    "chatgptGuide": "Anleitung für Computer, Android und iPhone",
     "moreTitle": "Fehlt etwas?",
     "moreText": "Schreib uns oder schau in die Dokumentation."
   },

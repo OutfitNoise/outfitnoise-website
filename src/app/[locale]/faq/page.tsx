@@ -2,6 +2,7 @@ import { Plus } from "lucide-react";
 import { PageHead } from "@/components/sections/page-head";
 import { ButtonLink } from "@/components/ui/button";
 import { JsonLd } from "@/components/ui/json-ld";
+import { ArrowLink } from "@/components/ui/links";
 import { PAGES } from "@/config/pages";
 import { docsLink } from "@/config/site";
 import type { Messages } from "@/i18n/messages";
@@ -13,7 +14,7 @@ export const generateMetadata = () => pageMetadata("faq");
 type Faq = Messages["faq"];
 const GROUPS: Record<keyof Faq["groups"], (keyof Faq["items"])[]> = {
   start: ["what", "free", "host", "knowledge", "phone", "appearance"],
-  ai: ["providers", "key", "cost"],
+  ai: ["providers", "key", "chatgpt", "cost"],
   data: ["images", "external", "people"],
   project: ["contribute", "commercial"],
 };
@@ -39,6 +40,11 @@ export default async function FaqPage() {
                     <Plus aria-hidden className="size-6 shrink-0 transition-transform group-open:rotate-45" />
                   </summary>
                   <p className="max-w-2xl pb-6 text-secondary">{items[id].answer}</p>
+                  {id === "chatgpt" && (
+                    <ArrowLink href={docsLink(locale, "chatgpt")} className="mb-6">
+                      {m.faq.chatgptGuide}
+                    </ArrowLink>
+                  )}
                 </details>
               ))}
             </div>

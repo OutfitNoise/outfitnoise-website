@@ -54,6 +54,7 @@ const DOCS = {
   updates: "/maintenance/updates",
   environment: "/configuration/environment-variables",
   ai: "/ai/connect",
+  chatgpt: "/ai/chatgpt-plan",
   encryption: "/security/encryption",
   users: "/administration/invitations",
   backups: "/maintenance/backup",
