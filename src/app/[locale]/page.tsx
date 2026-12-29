@@ -1,3 +1,4 @@
+import { BookOpen } from "lucide-react";
 import { ThemeChoices } from "@/components/themes/theme-choices";
 import { DiscordCard } from "@/components/sections/discord-card";
 import { Terminal } from "@/components/sections/terminal";
@@ -9,7 +10,7 @@ import { JsonLd } from "@/components/ui/json-ld";
 import { ArrowLink } from "@/components/ui/links";
 import { INSTALL_COMMANDS } from "@/config/commands";
 import { PAGES } from "@/config/pages";
-import { LINKS } from "@/config/site";
+import { docsLink, LINKS } from "@/config/site";
 import { getPage } from "@/i18n/server";
 import { pageMetadata } from "@/lib/metadata";
 
@@ -37,6 +38,10 @@ export default async function HomePage() {
             <div className="mt-8 flex flex-wrap gap-3">
               <ButtonLink look="primary" size="tall" href={to("selfHosting")}>
                 {m.home.primary}
+              </ButtonLink>
+              <ButtonLink size="tall" href={docsLink(locale)} className="max-w-full wrap-anywhere hyphens-auto">
+                <BookOpen aria-hidden className="size-5" />
+                {m.common.docs}
               </ButtonLink>
               <ButtonLink size="tall" href={LINKS.github}>
                 <GithubMark className="size-5" />
@@ -116,6 +121,26 @@ export default async function HomePage() {
             </ArrowLink>
           </div>
           <Terminal label={m.features.command} lines={INSTALL_COMMANDS} />
+        </div>
+      </section>
+
+      <section aria-labelledby="docs" className="border-t border-line bg-surface">
+        <div className="page section grid gap-10 lg:grid-cols-[5fr_7fr] lg:gap-20">
+          <div>
+            <h2 id="docs">{m.home.docsTitle}</h2>
+            <p className="mt-4 max-w-xl text-lead text-secondary">{m.home.docsText}</p>
+            <ButtonLink look="primary" size="tall" href={docsLink(locale)} className="mt-8 max-w-full wrap-anywhere hyphens-auto">
+              <BookOpen aria-hidden className="size-5" />
+              {m.home.docsLink}
+            </ButtonLink>
+          </div>
+          <ul className="grid content-start gap-x-8 sm:grid-cols-2">
+            {(["installation", "wardrobe", "recommendations", "ai", "backups", "troubleshooting"] as const).map((id) => (
+              <li key={id} className="border-t border-line-strong py-3">
+                <ArrowLink href={docsLink(locale, id)}>{m.home.docs[id]}</ArrowLink>
+              </li>
+            ))}
+          </ul>
         </div>
       </section>
 

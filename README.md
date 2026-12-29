@@ -4,6 +4,8 @@
 
 The public website of [OUTFITNOISE](https://github.com/OutfitNoise/OUTFITNOISE), a digital wardrobe that people run on their own server. The website introduces the app, shows its six themes live and explains self-hosting.
 
+📖 The guides for the app are at **[docs.outfitnoise.app](https://docs.outfitnoise.app/en)**, from the repository [outfitnoise-docs](https://github.com/OutfitNoise/outfitnoise-docs).
+
 This is a separate project. It needs neither the app nor its database, and it contains no secrets of it. The app runs with Docker. This website is a normal Next.js server that [Coolify](https://coolify.io) builds with [Railpack](https://railpack.com). There is no Docker configuration here.
 
 ## Technology

@@ -1,10 +1,11 @@
+import { BookOpen } from "lucide-react";
 import { PageHead } from "@/components/sections/page-head";
 import { JsonLd } from "@/components/ui/json-ld";
 import { Terminal } from "@/components/sections/terminal";
 import { ButtonLink } from "@/components/ui/button";
 import { ArrowLink } from "@/components/ui/links";
 import { INSTALL_COMMANDS } from "@/config/commands";
-import { LINKS } from "@/config/site";
+import { docsLink } from "@/config/site";
 import { getPage } from "@/i18n/server";
 import { pageMetadata } from "@/lib/metadata";
 
@@ -23,13 +24,18 @@ const Facts = ({ items }: { items: { title: string; text: string }[] }) => (
 );
 
 export default async function SelfHostingPage() {
-  const { messages: m } = await getPage();
+  const { locale, messages: m } = await getPage();
   const h = m.hosting;
   return (
     <>
       <JsonLd page="selfHosting" />
       <PageHead title={h.title} lead={h.lead}>
-        <ButtonLink look="primary" size="tall" href={LINKS.installation} className="mt-8 max-w-full wrap-anywhere hyphens-auto">
+        <ButtonLink
+          look="primary"
+          size="tall"
+          href={docsLink(locale, "installation")}
+          className="mt-8 max-w-full wrap-anywhere hyphens-auto"
+        >
           {h.guide}
         </ButtonLink>
       </PageHead>
@@ -80,7 +86,7 @@ export default async function SelfHostingPage() {
               <div key={title} className="mt-4 border-t border-line pt-4">
                 <h4 className="type-heading text-sub">{title}</h4>
                 <p className="mt-1 text-secondary">{text}</p>
-                <ArrowLink href={i ? LINKS.coolify : LINKS.compose}>{h.methodLinks[i]}</ArrowLink>
+                <ArrowLink href={docsLink(locale, i ? "coolify" : "compose")}>{h.methodLinks[i]}</ArrowLink>
               </div>
             ))}
           </div>
@@ -99,7 +105,7 @@ export default async function SelfHostingPage() {
           <h2 id="backup">{h.backupTitle}</h2>
           <p className="mt-4 max-w-2xl text-lead">{h.backupText}</p>
           <a
-            href={LINKS.backups}
+            href={docsLink(locale, "backups")}
             className="mt-6 inline-flex min-h-11 items-center type-button text-action underline decoration-2 underline-offset-6"
           >
             {h.backupLink}
@@ -113,10 +119,14 @@ export default async function SelfHostingPage() {
           <ul className="mt-8 grid gap-x-8 gap-y-2 sm:grid-cols-2 lg:grid-cols-3">
             {(Object.keys(h.docs) as (keyof typeof h.docs)[]).map((id) => (
               <li key={id} className="border-t border-line py-2">
-                <ArrowLink href={LINKS[id]}>{h.docs[id]}</ArrowLink>
+                <ArrowLink href={docsLink(locale, id)}>{h.docs[id]}</ArrowLink>
               </li>
             ))}
           </ul>
+          <ButtonLink href={docsLink(locale)} className="mt-8 max-w-full wrap-anywhere hyphens-auto">
+            <BookOpen aria-hidden className="size-5" />
+            {m.home.docsLink}
+          </ButtonLink>
         </div>
       </section>
     </>

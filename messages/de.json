@@ -15,6 +15,7 @@
     "selfHosting": "Self-Hosting",
     "community": "Community",
     "faq": "FAQ",
+    "docs": "Doku",
     "contact": "Kontakt",
     "imprint": "Impressum",
     "privacy": "Datenschutz",
@@ -194,6 +195,17 @@
     "hostTitle": "Läuft bei dir",
     "hostText": "Ein Server, Docker Compose oder Coolify und deine eigene Adresse. Die Datenbank gehört zur Installation, ein Konto bei uns gibt es nicht.",
     "hostLink": "So funktioniert Self-Hosting",
+    "docsTitle": "Jeder Schritt, erklärt",
+    "docsText": "Einrichten, die App kennenlernen, ein Problem lösen: Für alles gibt es in der Dokumentation eine Anleitung mit Bildern aus der echten App. Auf Deutsch und Englisch und mit Suche.",
+    "docsLink": "Dokumentation öffnen",
+    "docs": {
+      "installation": "Schnellstart",
+      "wardrobe": "Schrank füllen",
+      "recommendations": "So entstehen Outfits",
+      "ai": "KI verbinden",
+      "backups": "Sichern und wiederherstellen",
+      "troubleshooting": "Problem lösen"
+    },
     "privacyTitle": "Dein Schrank ist privat",
     "privacyText": "Ein Kleiderschrank verrät viel. Deshalb geht die App so damit um:",
     "privacy": [
@@ -474,7 +486,7 @@
     "backupText": "Die Sicherung von Datenbank und Fotos und die beiden Schlüssel aus deiner Konfiguration. Ohne die Schlüssel kann niemand die Fotos wieder öffnen, auch du nicht. Bewahre sie an einem zweiten Ort auf.",
     "backupLink": "Sichern und wiederherstellen",
     "docsTitle": "Weiterlesen",
-    "docsText": "Die offizielle Dokumentation liegt im Repository der App, auf Englisch.",
+    "docsText": "Die Dokumentation erklärt jeden Schritt, auf Deutsch und Englisch.",
     "docs": {
       "installation": "Installation",
       "firstSetup": "Erste Einrichtung",
@@ -706,7 +718,7 @@
   },
   "privacy": {
     "title": "Datenschutzerklärung",
-    "lead": "Diese Seite betrifft nur diese Website. Hier gibt es keine Konten, keine Cookies, keine Analyse und keine Werbung. Für eine Installation der App ist verantwortlich, wer sie betreibt.",
+    "lead": "Diese Seite betrifft diese Website und ihre Dokumentation unter docs.outfitnoise.app. Hier gibt es keine Konten, keine Cookies, keine Analyse und keine Werbung. Für eine Installation der App ist verantwortlich, wer sie betreibt.",
     "controllerTitle": "Wer verantwortlich ist",
     "visitTitle": "Wenn du diese Website besuchst",
     "visitText": "Dein Browser sendet IP-Adresse, aufgerufene Seite, Uhrzeit und Angaben über sich selbst. Der Server braucht das, um die Seite auszuliefern. Die Website selbst schreibt kein Zugriffsprotokoll und bildet kein Profil. Server und Proxy können für Betrieb und Sicherheit Zugriffsprotokolle führen.",
@@ -725,6 +737,8 @@
       "purposeValue": "Merkt sich Theme und Helligkeit, zum Beispiel „earth.light“.",
       "durationValue": "Bis du ihn löschst"
     },
+    "docsTitle": "Die Dokumentation",
+    "docsText": "docs.outfitnoise.app läuft auf demselben Server wie diese Website und arbeitet genauso: keine Konten, keine Cookies, keine Analyse. Deine Suchworte gehen nur an diesen Server und werden nicht gespeichert. Dein Browser merkt sich dort das Theme und die Reiter, die du wählst, zum Beispiel deinen Weg der Installation. Beides kannst du jederzeit in deinem Browser löschen.",
     "thirdTitle": "Andere Dienste",
     "thirdText": "Schriften, Bilder und Skripte kommen von diesem Server. Von anderen Firmen wird nichts geladen. Links zu GitHub und Discord öffnen diese Dienste erst, wenn du sie anklickst. Dann gelten deren Regeln.",
     "rightsTitle": "Rechtsgrundlagen und deine Rechte"

@@ -3,7 +3,7 @@ import { PageHead } from "@/components/sections/page-head";
 import { ButtonLink } from "@/components/ui/button";
 import { JsonLd } from "@/components/ui/json-ld";
 import { PAGES } from "@/config/pages";
-import { LINKS } from "@/config/site";
+import { docsLink } from "@/config/site";
 import type { Messages } from "@/i18n/messages";
 import { getPage } from "@/i18n/server";
 import { pageMetadata } from "@/lib/metadata";
@@ -53,7 +53,7 @@ export default async function FaqPage() {
             <ButtonLink look="primary" href={`/${locale}${PAGES.contact}`}>
               {m.nav.contact}
             </ButtonLink>
-            <ButtonLink href={LINKS.docs}>{m.common.docs}</ButtonLink>
+            <ButtonLink href={docsLink(locale)}>{m.common.docs}</ButtonLink>
           </div>
         </div>
       </section>

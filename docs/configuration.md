@@ -8,11 +8,11 @@ Values are checked when they are used. A wrong public address stops the build. W
 
 Next.js writes these values into the pages while it builds. Everybody can see them. After a change, build again.
 
-| Variable                        | Purpose                                                                                                          | Required           | Example                                                     | Default                                                  | Sensitive |
-| ------------------------------- | ---------------------------------------------------------------------------------------------------------------- | ------------------ | ----------------------------------------------------------- | -------------------------------------------------------- | --------- |
-| `NEXT_PUBLIC_SITE_URL`          | Public address of this website, for canonical links, `sitemap.xml`, `robots.txt` and social images               | In production, yes | `https://www.example.org`                                   | `http://localhost:3000`, with a warning in the build log | No        |
-| `NEXT_PUBLIC_GITHUB_URL`        | Repository of the app. Issue, license and release links come from it                                             | No                 | `https://github.com/OutfitNoise/OUTFITNOISE`                | The example                                              | No        |
-| `NEXT_PUBLIC_DOCUMENTATION_URL` | Folder with the documentation of the app. The pages `getting-started/installation.md` and so on must be below it | No                 | `https://github.com/OutfitNoise/OUTFITNOISE/blob/main/docs` | The example                                              | No        |
+| Variable                        | Purpose                                                                                             | Required           | Example                                      | Default                                                  | Sensitive |
+| ------------------------------- | --------------------------------------------------------------------------------------------------- | ------------------ | -------------------------------------------- | -------------------------------------------------------- | --------- |
+| `NEXT_PUBLIC_SITE_URL`          | Public address of this website, for canonical links, `sitemap.xml`, `robots.txt` and social images  | In production, yes | `https://www.example.org`                    | `http://localhost:3000`, with a warning in the build log | No        |
+| `NEXT_PUBLIC_GITHUB_URL`        | Repository of the app. Issue, license and release links come from it                                | No                 | `https://github.com/OutfitNoise/OUTFITNOISE` | The example                                              | No        |
+| `NEXT_PUBLIC_DOCUMENTATION_URL` | Address of the documentation. The links add the language and the page, for example `/en/ai/connect` | No                 | `https://docs.outfitnoise.app`               | The example                                              | No        |
 
 In Coolify: **Environment Variables**, available at **build time and runtime**. The server also reads `NEXT_PUBLIC_SITE_URL` from the build when it checks where a contact message comes from.
 

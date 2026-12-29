@@ -3,7 +3,7 @@ import { ThemeSwitcher } from "@/components/themes/theme-switcher";
 import { buttonStyle } from "@/components/ui/button";
 import { GithubMark } from "@/components/ui/github-mark";
 import { MAIN_NAV, PAGES } from "@/config/pages";
-import { GITHUB_URL } from "@/config/site";
+import { docsLink, GITHUB_URL } from "@/config/site";
 import { getPage } from "@/i18n/server";
 import { cn } from "@/lib/cn";
 import { BrandLogo } from "./brand-logo";
@@ -13,7 +13,10 @@ import { NavLinks } from "./nav-links";
 
 export async function SiteHeader() {
   const { locale, messages: m } = await getPage();
-  const items = MAIN_NAV.map((id) => ({ href: `/${locale}${PAGES[id]}`, label: m.nav[id] }));
+  const items = [
+    ...MAIN_NAV.map((id) => ({ href: `/${locale}${PAGES[id]}`, label: m.nav[id] })),
+    { href: docsLink(locale), label: m.nav.docs },
+  ];
   const github = { href: GITHUB_URL, label: m.common.github };
   return (
     <header className="sticky top-0 z-40 border-b border-line bg-background pt-safe">
