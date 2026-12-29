@@ -1,4 +1,5 @@
 import { z } from "zod";
+import type { Locale } from "@/i18n/config";
 
 const address = (fallback: string) =>
   z
@@ -11,7 +12,7 @@ const address = (fallback: string) =>
 export const publicConfig = z.object({
   siteUrl: address("http://localhost:3000"),
   githubUrl: address("https://github.com/OutfitNoise/OUTFITNOISE"),
-  docsUrl: address("https://github.com/OutfitNoise/OUTFITNOISE/blob/main/docs"),
+  docsUrl: address("https://docs.outfitnoise.app"),
 });
 const site = publicConfig.parse({
   siteUrl: process.env.NEXT_PUBLIC_SITE_URL,
@@ -22,10 +23,9 @@ const site = publicConfig.parse({
 export const SITE_URL = site.siteUrl;
 export const GITHUB_URL = site.githubUrl;
 const issue = (template: string) => `${GITHUB_URL}/issues/new?template=${template}.yml`;
-const docs = (page: string) => `${site.docsUrl}/${page}.md`;
 const root = (file: string) => `${GITHUB_URL}/blob/main/${file}`;
 
-/** Every address outside this website. All of them exist in the repository of the app, except Discord. */
+/** The addresses outside this website, except the documentation. */
 export const LINKS = {
   github: GITHUB_URL,
   organization: GITHUB_URL.replace(/\/[^/]+$/, ""),
@@ -33,28 +33,33 @@ export const LINKS = {
   releases: `${GITHUB_URL}/releases`,
   bug: issue("bug-report"),
   idea: issue("feature-request"),
-  docsIssue: issue("documentation"),
+  docsIssue: `${GITHUB_URL.replace(/\/[^/]+$/, "")}/outfitnoise-docs/issues/new`,
   contributing: root("CONTRIBUTING.md"),
   license: root("LICENSE"),
   /** This invitation has no end date. */ discord: "https://discord.gg/TGqtqbKYub",
   conduct: root("CODE_OF_CONDUCT.md"),
   security: root("SECURITY.md"),
-  docs: docs("README"),
-  installation: docs("getting-started/installation"),
-  firstSetup: docs("getting-started/first-setup"),
-  compose: docs("deployment/docker-compose"),
-  coolify: docs("deployment/coolify"),
-  reverseProxy: docs("deployment/reverse-proxy"),
-  updates: docs("deployment/updates"),
-  environment: docs("configuration/environment-variables"),
-  ai: docs("configuration/ai-providers"),
-  encryption: docs("configuration/encryption"),
-  users: docs("administration/users"),
-  backups: docs("administration/backups"),
-  dataProtection: docs("security/data-protection"),
-  themes: docs("design/themes"),
-  translations: docs("development/internationalization"),
-  localDevelopment: docs("development/local-development"),
-  testPlan: docs("development/test-plan"),
 } as const;
-export type LinkId = keyof typeof LINKS;
+
+/** Pages of the documentation. A page has the same path in every language. */
+const DOCS = {
+  docs: "",
+  installation: "/getting-started/quick-start",
+  firstSetup: "/getting-started/first-setup",
+  wardrobe: "/wardrobe/overview",
+  recommendations: "/outfits/recommendations",
+  compose: "/installation/docker-compose",
+  coolify: "/installation/coolify",
+  reverseProxy: "/installation/reverse-proxy",
+  updates: "/maintenance/updates",
+  environment: "/configuration/environment-variables",
+  ai: "/ai/connect",
+  encryption: "/security/encryption",
+  users: "/administration/invitations",
+  backups: "/maintenance/backup",
+  dataProtection: "/security/data-protection",
+  troubleshooting: "/troubleshooting",
+  themes: "/developer/design-system",
+  translations: "/developer/internationalization",
+} as const;
+export const docsLink = (locale: Locale, page: keyof typeof DOCS = "docs") => `${site.docsUrl}/${locale}${DOCS[page]}`;

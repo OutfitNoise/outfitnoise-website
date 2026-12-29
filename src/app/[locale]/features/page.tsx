@@ -9,7 +9,7 @@ import { ButtonLink } from "@/components/ui/button";
 import { ArrowLink } from "@/components/ui/links";
 import { INSTALL_COMMANDS } from "@/config/commands";
 import { PAGES } from "@/config/pages";
-import { LINKS } from "@/config/site";
+import { docsLink } from "@/config/site";
 import { SHOT_SIZE, shotFile, type ShotId } from "@/config/shots";
 import type { Messages } from "@/i18n/messages";
 import { getPage } from "@/i18n/server";
@@ -127,7 +127,7 @@ export default async function FeaturesPage() {
                         </ArrowLink>
                       )}
                       {id === "providers" && (
-                        <ArrowLink href={LINKS.ai} className="mt-4">
+                        <ArrowLink href={docsLink(locale, "ai")} className="mt-4">
                           {m.hosting.docs.ai}
                         </ArrowLink>
                       )}

@@ -1,6 +1,6 @@
 import de from "../../messages/de.json" with { type: "json" };
 import en from "../../messages/en.json" with { type: "json" };
-import { LINKS } from "../../src/config/site";
+import { docsLink, LINKS } from "../../src/config/site";
 import { expect, expectAccessible, expectNoOverflow, PATHS, test } from "../support/browser";
 
 const KEYS = ["home", "features", "themes", "selfHosting", "community", "faq", "contact", "imprint", "privacy"] as const;
@@ -57,9 +57,12 @@ test("every link inside the website works", async ({ page, request }, info) => {
   const inside = [...found].filter((href) => href.startsWith("http://localhost"));
   expect(inside.length).toBeGreaterThan(PATHS.length * 2 - 1);
   for (const href of inside) expect((await request.get(href)).status(), href).toBe(200);
-  // Every other address belongs to the repository of the app, except the invitation to Discord.
+  // Every other address belongs to the project on GitHub or to the documentation in the language of the page, except the invitation to Discord.
   expect(
-    [...found].filter((href) => !href.startsWith("http://localhost") && !href.startsWith("https://github.com/OutfitNoise/OUTFITNOISE")),
+    [...found].filter(
+      (href) =>
+        !["http://localhost", "https://github.com/OutfitNoise/", docsLink("en"), docsLink("de")].some((start) => href.startsWith(start)),
+    ),
   ).toEqual([LINKS.discord]);
 });
 

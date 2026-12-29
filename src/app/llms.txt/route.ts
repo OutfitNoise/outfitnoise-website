@@ -1,5 +1,5 @@
 import { PAGE_IDS, PAGES } from "@/config/pages";
-import { LINKS, SITE_URL } from "@/config/site";
+import { docsLink, LINKS, SITE_URL } from "@/config/site";
 import { DEFAULT_LOCALE, LOCALE_LIST, LOCALES } from "@/i18n/config";
 import { MESSAGES } from "@/i18n/messages";
 
@@ -20,8 +20,8 @@ export function GET() {
       .map(({ question, answer }) => `### ${question}\n\n${answer}`)
       .join("\n\n")}`,
     `## Documentation and source\n\n${[
-      link(m.hosting.docs.installation, LINKS.installation),
-      link(m.common.docs, LINKS.docs),
+      link(m.hosting.docs.installation, docsLink(DEFAULT_LOCALE, "installation")),
+      link(m.common.docs, docsLink(DEFAULT_LOCALE)),
       link("GitHub", LINKS.github),
       link("Discord", LINKS.discord),
     ].join("\n")}`,

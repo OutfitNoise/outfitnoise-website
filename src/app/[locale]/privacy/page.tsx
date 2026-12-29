@@ -61,6 +61,9 @@ export default async function PrivacyPage() {
             ))}
           </dl>
         </Part>
+        <Part title={p.docsTitle}>
+          <p>{p.docsText}</p>
+        </Part>
         <Part title={p.thirdTitle}>
           <p>{p.thirdText}</p>
         </Part>

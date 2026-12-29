@@ -4,7 +4,7 @@ import { PageHead } from "@/components/sections/page-head";
 import { JsonLd } from "@/components/ui/json-ld";
 import { ArrowLink } from "@/components/ui/links";
 import { PAGES } from "@/config/pages";
-import { LINKS } from "@/config/site";
+import { docsLink, LINKS } from "@/config/site";
 import type { Messages } from "@/i18n/messages";
 import { getPage } from "@/i18n/server";
 import { pageMetadata } from "@/lib/metadata";
@@ -39,7 +39,10 @@ export default async function CommunityPage() {
               <li key={id} className="grid gap-2 border-b border-line py-6 md:grid-cols-[4fr_5fr_3fr] md:items-baseline md:gap-8">
                 <h3>{c.ways[id].title}</h3>
                 <p className="text-secondary">{c.ways[id].text}</p>
-                <ArrowLink href={LINKS[id]} className="md:justify-self-end">
+                <ArrowLink
+                  href={id === "translations" || id === "themes" ? docsLink(locale, id) : LINKS[id]}
+                  className="md:justify-self-end"
+                >
                   {c.ways[id].link}
                 </ArrowLink>
               </li>

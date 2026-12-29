@@ -1,6 +1,6 @@
 import { PAGES, type PageId } from "@/config/pages";
 import { shotFile, type ShotId } from "@/config/shots";
-import { LINKS, SITE_URL } from "@/config/site";
+import { docsLink, LINKS, SITE_URL } from "@/config/site";
 import { LOCALE_LIST, type Locale } from "@/i18n/config";
 import type { Messages } from "@/i18n/messages";
 import { socialImage } from "@/lib/metadata";
@@ -47,7 +47,7 @@ const app = (locale: Locale, m: Messages) => ({
   offers: { "@type": "Offer", price: 0, priceCurrency: "EUR" },
   license: "https://www.gnu.org/licenses/agpl-3.0.html",
   downloadUrl: LINKS.releases,
-  softwareHelp: { "@type": "CreativeWork", url: LINKS.docs },
+  softwareHelp: { "@type": "CreativeWork", url: docsLink(locale) },
   sameAs: LINKS.github,
   publisher: { "@id": ORGANIZATION },
 });
