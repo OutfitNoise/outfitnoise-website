@@ -141,6 +141,7 @@
   },
   "shots": {
     "today": "The app's Today page: a look of navy blazer, dark sweater, white shirt, navy trousers and brown shoes, with two alternatives.",
+    "week": "The week: seven days with date, weather and occasion, and a look from the closet for each one.",
     "closet": "The closet: a grid of cut-out garments with search, filters and categories.",
     "item": "Navy wool trousers in detail, with colour, type, material, pattern and style.",
     "rating": "An outfit rating: 8 out of 10 overall, one change that helps most and a score for each criterion.",
@@ -179,7 +180,7 @@
       },
       {
         "title": "Up to four looks a day",
-        "text": "From your own closet, for the weather and what you have planned. Swap a piece or pin your favourite."
+        "text": "From your own closet, for the weather and what you have planned. Swap a piece, pin your favourite, or plan the whole week."
       },
       {
         "title": "Feedback that says why",
@@ -278,7 +279,7 @@
   },
   "features": {
     "title": "What it does",
-    "lead": "Fourteen things that OUTFITNOISE really does today. Every screenshot comes from the app, with invented sample clothes. The answers of the AI in them are sample texts too.",
+    "lead": "Fifteen things that OUTFITNOISE really does today. Every screenshot comes from the app, with invented sample clothes. The answers of the AI in them are sample texts too.",
     "contents": "On this page",
     "groups": {
       "closet": "Your closet",
@@ -311,6 +312,11 @@
         "title": "Looks for today and tomorrow",
         "text": "With AI, you get up to four looks for the day from your closet, for the weather, your occasion and your style. Without AI, the app suggests looks by fixed rules.",
         "example": "Six degrees and rain in the morning, a client meeting, then an exhibition: rain jacket first, and at midday the sweater is enough."
+      },
+      "week": {
+        "title": "Plan the week",
+        "text": "One look for each of the next seven days, by the occasion and the weather of the day. No look and no top comes twice if your closet is large enough. Swap two days, keep what you like, and set once what your usual week looks like.",
+        "example": "The meeting moves from Tuesday to Thursday. You swap the two looks, and the rest of the week stays as it is."
       },
       "rating": {
         "title": "Outfit rating",

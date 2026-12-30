@@ -4,6 +4,7 @@ import type { ThemeId } from "@/themes/registry";
 /** Screenshots of the app with synthetic data, in public/screenshots. */
 export type ShotId =
   | "today"
+  | "week"
   | "closet"
   | "item"
   | "rating"
