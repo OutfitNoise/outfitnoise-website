@@ -141,6 +141,7 @@
   },
   "shots": {
     "today": "Die Seite Heute der App: ein Look aus dunkelblauem Blazer, dunklem Pullover, weißem Hemd, dunkelblauer Hose und braunen Schuhen, daneben zwei Alternativen.",
+    "week": "Die Woche: sieben Tage mit Datum, Wetter und Anlass, und für jeden ein Look aus dem Schrank.",
     "closet": "Der Schrank: freigestellte Kleidungsstücke im Raster mit Suche, Filtern und Kategorien.",
     "item": "Eine dunkelblaue Wollhose im Detail, mit Farbe, Art, Material, Muster und Stil.",
     "rating": "Eine Outfit-Bewertung: insgesamt 8 von 10, die wichtigste Änderung und Punkte für jedes Kriterium.",
@@ -179,7 +180,7 @@
       },
       {
         "title": "Bis zu vier Looks am Tag",
-        "text": "Aus deinem eigenen Schrank, passend zu Wetter und Plänen. Tausche ein Teil oder pinne dein Lieblingsstück an."
+        "text": "Aus deinem eigenen Schrank, passend zu Wetter und Plänen. Tausche ein Teil, pinne dein Lieblingsstück an oder plane gleich die ganze Woche."
       },
       {
         "title": "Feedback mit Begründung",
@@ -278,7 +279,7 @@
   },
   "features": {
     "title": "Was es kann",
-    "lead": "Vierzehn Dinge, die OUTFITNOISE heute wirklich kann. Jeder Screenshot stammt aus der App, mit erfundener Beispielkleidung. Auch die Antworten der KI darin sind Beispieltexte.",
+    "lead": "Fünfzehn Dinge, die OUTFITNOISE heute wirklich kann. Jeder Screenshot stammt aus der App, mit erfundener Beispielkleidung. Auch die Antworten der KI darin sind Beispieltexte.",
     "contents": "Auf dieser Seite",
     "groups": {
       "closet": "Dein Schrank",
@@ -311,6 +312,11 @@
         "title": "Looks für heute und morgen",
         "text": "Mit KI bekommst du bis zu vier Looks für den Tag aus deinem Schrank, passend zu Wetter, Anlass und Stil. Ohne KI schlägt die App Looks nach festen Regeln vor.",
         "example": "Morgens sechs Grad und Regen, Kundentermin, danach Ausstellung: erst die Regenjacke, mittags reicht der Pullover."
+      },
+      "week": {
+        "title": "Die Woche planen",
+        "text": "Ein Look für jeden der nächsten sieben Tage, nach Anlass und Wetter des Tages. Ist dein Schrank groß genug, kommt kein Look und kein Oberteil doppelt. Tausche zwei Tage, behalte, was dir gefällt, und lege einmal fest, wie deine übliche Woche aussieht.",
+        "example": "Der Termin rutscht von Dienstag auf Donnerstag. Du tauschst die beiden Looks, und der Rest der Woche bleibt, wie er ist."
       },
       "rating": {
         "title": "Outfit-Bewertung",
