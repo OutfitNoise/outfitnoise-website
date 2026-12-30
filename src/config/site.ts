@@ -31,6 +31,7 @@ export const LINKS = {
   organization: GITHUB_URL.replace(/\/[^/]+$/, ""),
   issues: `${GITHUB_URL}/issues`,
   releases: `${GITHUB_URL}/releases`,
+  roadmap: "https://github.com/orgs/OutfitNoise/projects/1",
   bug: issue("bug-report"),
   idea: issue("feature-request"),
   docsIssue: `${GITHUB_URL.replace(/\/[^/]+$/, "")}/outfitnoise-docs/issues/new`,

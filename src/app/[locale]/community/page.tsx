@@ -14,6 +14,7 @@ export const generateMetadata = () => pageMetadata("community");
 const WAYS = [
   "github",
   "bug",
+  "roadmap",
   "idea",
   "contributing",
   "translations",

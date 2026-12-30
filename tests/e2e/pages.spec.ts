@@ -57,13 +57,13 @@ test("every link inside the website works", async ({ page, request }, info) => {
   const inside = [...found].filter((href) => href.startsWith("http://localhost"));
   expect(inside.length).toBeGreaterThan(PATHS.length * 2 - 1);
   for (const href of inside) expect((await request.get(href)).status(), href).toBe(200);
-  // Every other address belongs to the project on GitHub or to the documentation in the language of the page, except the invitation to Discord.
+  // Every other address belongs to the project on GitHub or to the documentation in the language of the page, except the invitation to Discord and the roadmap of the organisation.
   expect(
     [...found].filter(
       (href) =>
         !["http://localhost", "https://github.com/OutfitNoise/", docsLink("en"), docsLink("de")].some((start) => href.startsWith(start)),
     ),
-  ).toEqual([LINKS.discord]);
+  ).toEqual([LINKS.discord, LINKS.roadmap]);
 });
 
 test("unknown addresses get a page in the right language", async ({ page }) => {

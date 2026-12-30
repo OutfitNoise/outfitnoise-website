@@ -30,6 +30,7 @@
     "project": "Project",
     "legal": "Legal",
     "releases": "Releases",
+    "roadmap": "Roadmap",
     "issues": "Issues",
     "license": "License",
     "security": "Report a security problem",
@@ -502,7 +503,7 @@
   "community": {
     "title": "Bring your own noise",
     "lead": "OUTFITNOISE is a personal project that anybody can read, run and improve. You do not have to be a developer to help.",
-    "waysTitle": "Seven ways to take part",
+    "waysTitle": "Eight ways to take part",
     "ways": {
       "github": {
         "title": "Read the code",
@@ -513,6 +514,11 @@
         "title": "Report a bug",
         "text": "Say what you did and what happened. Please leave out keys, photos and private addresses.",
         "link": "Report a bug"
+      },
+      "roadmap": {
+        "title": "Vote for an idea",
+        "text": "The roadmap shows ideas for the next versions. There are no dates and no promises. Give an idea a thumbs-up on GitHub if you want it.",
+        "link": "Open the roadmap"
       },
       "idea": {
         "title": "Suggest a feature",
