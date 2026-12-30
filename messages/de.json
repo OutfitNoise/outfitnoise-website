@@ -30,6 +30,7 @@
     "project": "Projekt",
     "legal": "Rechtliches",
     "releases": "Versionen",
+    "roadmap": "Roadmap",
     "issues": "Issues",
     "license": "Lizenz",
     "security": "Sicherheitslücke melden",
@@ -502,7 +503,7 @@
   "community": {
     "title": "Bring deinen eigenen Noise mit",
     "lead": "OUTFITNOISE ist ein persönliches Projekt, das alle lesen, betreiben und verbessern können. Zum Mithelfen musst du nicht programmieren.",
-    "waysTitle": "Sieben Wege, mitzumachen",
+    "waysTitle": "Acht Wege, mitzumachen",
     "ways": {
       "github": {
         "title": "Code lesen",
@@ -513,6 +514,11 @@
         "title": "Fehler melden",
         "text": "Schreib, was du getan hast und was passiert ist. Bitte ohne Schlüssel, Fotos und private Adressen.",
         "link": "Fehler melden"
+      },
+      "roadmap": {
+        "title": "Für eine Idee abstimmen",
+        "text": "Die Roadmap zeigt Ideen für die nächsten Versionen. Es gibt keine Termine und keine Versprechen. Gib einer Idee auf GitHub einen Daumen hoch, wenn du sie möchtest.",
+        "link": "Roadmap öffnen"
       },
       "idea": {
         "title": "Funktion vorschlagen",

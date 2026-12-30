@@ -24,6 +24,7 @@ export function GET() {
       link(m.common.docs, docsLink(DEFAULT_LOCALE)),
       link("GitHub", LINKS.github),
       link("Discord", LINKS.discord),
+      link(m.footer.roadmap, LINKS.roadmap),
     ].join("\n")}`,
     `## Languages\n\n${LOCALE_LIST.map((l) => link(LOCALES[l].nativeName, `${SITE_URL}/${l}`)).join("\n")}`,
   ].join("\n\n");

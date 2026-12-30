@@ -16,6 +16,7 @@ export async function SiteFooter() {
         { href: LINKS.github, label: "GitHub" },
         { href: LINKS.discord, label: "Discord" },
         { href: LINKS.releases, label: m.footer.releases },
+        { href: LINKS.roadmap, label: m.footer.roadmap },
         { href: LINKS.issues, label: m.footer.issues },
         { href: LINKS.license, label: m.footer.license },
         { href: LINKS.security, label: m.footer.security },
