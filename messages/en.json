@@ -343,7 +343,7 @@
       },
       "providers": {
         "title": "Your choice of AI",
-        "text": "OpenAI, OpenRouter, Groq, Mistral, or a local model with Ollama or LM Studio. Any other address with an OpenAI-compatible interface can work too. Your key is stored encrypted.",
+        "text": "OpenAI, OpenRouter, Groq, Mistral, or a local model with Ollama or LM Studio. Any other address with an OpenAI-compatible interface can work too. Your key is stored encrypted. Without a key, you sign in with your ChatGPT Plus or Pro.",
         "example": "With Ollama on your own computer, photos do not leave your network, not even for the recognition."
       },
       "invites": {
@@ -427,7 +427,7 @@
       },
       {
         "title": "AI",
-        "text": "Optional: the address of a provider and usually a key. A model that understands pictures is necessary for photos."
+        "text": "Optional: your ChatGPT Plus or Pro, or the address of a provider and usually a key. A model that understands pictures is necessary for photos."
       }
     ],
     "stepsTitle": "From zero to closet",
@@ -612,11 +612,15 @@
       },
       "key": {
         "question": "Do I need an API key?",
-        "answer": "Only for AI from a provider that asks for one. Local models usually need none. The person who runs the installation can also offer one key for everybody."
+        "answer": "Not with ChatGPT Plus or Pro, there you sign in with your account. At OpenRouter you can sign in too, and it creates the key for you. Other providers ask for a key, local models usually do not. The person who runs the installation can also offer one key for everybody."
+      },
+      "chatgpt": {
+        "question": "Can I use my ChatGPT plan?",
+        "answer": "Yes, ChatGPT Plus or Pro. You sign in at OpenAI once, on a computer or on your phone, and it counts for all your devices. The requests count towards the limit of your plan and need no API credit. It recognises clothes, puts looks together, rates outfits, answers in Noise AI and searches for products. Only removing a background with AI still needs an API key."
       },
       "cost": {
         "question": "Does using AI cost money?",
-        "answer": "Usually yes. The provider sends you the bill, not us, and the price depends on the model and on how much you use it. Local models cost only electricity and need a strong enough computer."
+        "answer": "Usually yes. The provider sends you the bill, not us, and the price depends on the model and on how much you use it. With ChatGPT Plus or Pro there is no extra bill, but the limit of your plan applies. Local models cost only electricity and need a strong enough computer."
       },
       "images": {
         "question": "Where are my images stored?",
@@ -639,6 +643,7 @@
         "answer": "Yes. The GNU AGPLv3 allows sale, paid hosting and commercial products. If you pass the app on, or offer a changed version over a network, you must share the source code under the same license. If you do not want that, ask about a separate license."
       }
     },
+    "chatgptGuide": "Guide for computer, Android and iPhone",
     "moreTitle": "Something missing?",
     "moreText": "Write to us, or look into the documentation."
   },
