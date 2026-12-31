@@ -5,6 +5,7 @@ import type { ThemeId } from "@/themes/registry";
 export type ShotId =
   | "today"
   | "week"
+  | "trip"
   | "closet"
   | "item"
   | "rating"

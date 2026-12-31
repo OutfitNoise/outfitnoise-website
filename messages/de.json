@@ -142,6 +142,7 @@
   "shots": {
     "today": "Die Seite Heute der App: ein Look aus dunkelblauem Blazer, dunklem Pullover, weißem Hemd, dunkelblauer Hose und braunen Schuhen, daneben zwei Alternativen.",
     "week": "Die Woche: sieben Tage mit Datum, Wetter und Anlass, und für jeden ein Look aus dem Schrank.",
+    "trip": "Eine Reise nach Berlin: ein Look für jeden Tag mit Datum, Wetter und Anlass, daneben die Packliste.",
     "closet": "Der Schrank: freigestellte Kleidungsstücke im Raster mit Suche, Filtern und Kategorien.",
     "item": "Eine dunkelblaue Wollhose im Detail, mit Farbe, Art, Material, Muster und Stil.",
     "rating": "Eine Outfit-Bewertung: insgesamt 8 von 10, die wichtigste Änderung und Punkte für jedes Kriterium.",
@@ -318,6 +319,11 @@
         "text": "Ein Look für jeden der nächsten sieben Tage, nach Anlass und Wetter des Tages. Ist dein Schrank groß genug, kommt kein Look und kein Oberteil doppelt. Tausche zwei Tage, behalte, was dir gefällt, lege einmal deine übliche Woche fest und schreib zu einem besonderen Tag eine Notiz in eigenen Worten.",
         "example": "Der Termin rutscht von Dienstag auf Donnerstag. Du tauschst die beiden Looks, und der Rest der Woche bleibt, wie er ist."
       },
+      "trip": {
+        "title": "Koffer packen",
+        "text": "Sag, wohin es geht und was deine Tasche fasst. Die App packt wenige Teile, aus denen viele Looks werden, passend zum Wetter am Ziel, und macht dir eine Packliste zum Abhaken. Unterwegs schlägt sie nur vor, was in deiner Tasche ist.",
+        "example": "Fünf Tage Berlin mit Handgepäck: Den dicken Mantel trägst du auf der Hinreise, und zwei Hosen reichen."
+      },
       "rating": {
         "title": "Outfit-Bewertung",
         "text": "Schick ein Foto von dem, was du trägst. Du bekommst Punkte für Farben, Schichten, Schuhe, Anlass und mehr, siehst, was schon passt, und die Änderung, die am meisten bringt. Was das Foto nicht zeigt, bekommt keine Punkte.",
@@ -486,7 +492,7 @@
       },
       {
         "title": "Was den Server verlässt",
-        "text": "Fotos und Worte einer KI-Aktion gehen an den Anbieter, den du gewählt hast. Für das Wetter geht eine auf etwa einen Kilometer gerundete Position an Open-Meteo. Bei Shop-Links und Produktsuche fragt die App auch diese Dienste."
+        "text": "Fotos und Worte einer KI-Aktion gehen an den Anbieter, den du gewählt hast. Für das Wetter geht eine auf etwa einen Kilometer gerundete Position an Open-Meteo, für eine Reise die des Ziels. Bei Shop-Links und Produktsuche fragt die App auch diese Dienste."
       }
     ],
     "backupTitle": "Backups brauchen zwei Dinge",
