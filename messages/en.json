@@ -142,6 +142,7 @@
   "shots": {
     "today": "The app's Today page: a look of navy blazer, dark sweater, white shirt, navy trousers and brown shoes, with two alternatives.",
     "week": "The week: seven days with date, weather and occasion, and a look from the closet for each one.",
+    "trip": "A trip to Berlin: a look for each day with date, weather and occasion, and next to it the packing list.",
     "closet": "The closet: a grid of cut-out garments with search, filters and categories.",
     "item": "Navy wool trousers in detail, with colour, type, material, pattern and style.",
     "rating": "An outfit rating: 8 out of 10 overall, one change that helps most and a score for each criterion.",
@@ -318,6 +319,11 @@
         "text": "One look for each of the next seven days, by the occasion and the weather of the day. No look and no top comes twice if your closet is large enough. Swap two days, keep what you like, set once what your usual week looks like, and add a note in your own words to a special day.",
         "example": "The meeting moves from Tuesday to Thursday. You swap the two looks, and the rest of the week stays as it is."
       },
+      "trip": {
+        "title": "Pack for a trip",
+        "text": "Say where you are going and how much your bag holds. The app packs few pieces that make many looks, for the weather at the destination, and writes you a packing list to tick off. On the way, it suggests only what is in your bag.",
+        "example": "Five days in Berlin with a cabin bag: you wear the heavy coat on the way there, and two pairs of trousers are enough."
+      },
       "rating": {
         "title": "Outfit rating",
         "text": "Send a photo of what you wear. You get scores for colours, layers, shoes, occasion and more, what already works, and the change that helps most. What a photo does not show gets no score.",
@@ -486,7 +492,7 @@
       },
       {
         "title": "What leaves the server",
-        "text": "Photos and words of an AI action go to the provider that you chose. For the weather, a position that is rounded to about one kilometre goes to Open-Meteo. If you use a shop link or the product search, the app also asks those services."
+        "text": "Photos and words of an AI action go to the provider that you chose. For the weather, a position that is rounded to about one kilometre goes to Open-Meteo, for a trip that of the destination. If you use a shop link or the product search, the app also asks those services."
       }
     ],
     "backupTitle": "Backups need two things",
