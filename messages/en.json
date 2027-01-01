@@ -143,6 +143,7 @@
     "today": "The app's Today page: a look of navy blazer, dark sweater, white shirt, navy trousers and brown shoes, with two alternatives.",
     "week": "The week: seven days with date, weather and occasion, and a look from the closet for each one.",
     "trip": "A trip to Berlin: a look for each day with date, weather and occasion, and next to it the packing list.",
+    "events": "The page Events: three events with date and occasion, two of them with a reserved look.",
     "closet": "The closet: a grid of cut-out garments with search, filters and categories.",
     "item": "Navy wool trousers in detail, with colour, type, material, pattern and style.",
     "rating": "An outfit rating: 8 out of 10 overall, one change that helps most and a score for each criterion.",
@@ -323,6 +324,11 @@
         "title": "Pack for a trip",
         "text": "Say where you are going and how much your bag holds. The app packs few pieces that make many looks, for the weather at the destination, and writes you a packing list to tick off. On the way, it suggests only what is in your bag.",
         "example": "Five days in Berlin with a cabin bag: you wear the heavy coat on the way there, and two pairs of trousers are enough."
+      },
+      "events": {
+        "title": "A look for an event",
+        "text": "Enter a wedding or a concert, up to about eleven months ahead, and reserve a look for it. It stays until the day comes. If a piece is in the laundry or lent out shortly before, the app reminds you.",
+        "example": "The wedding is in five days, and the white shirt is still in the laundry. The app tells you while there is time."
       },
       "rating": {
         "title": "Outfit rating",

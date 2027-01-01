@@ -6,6 +6,7 @@ export type ShotId =
   | "today"
   | "week"
   | "trip"
+  | "events"
   | "closet"
   | "item"
   | "rating"

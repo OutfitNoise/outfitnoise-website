@@ -143,6 +143,7 @@
     "today": "Die Seite Heute der App: ein Look aus dunkelblauem Blazer, dunklem Pullover, weißem Hemd, dunkelblauer Hose und braunen Schuhen, daneben zwei Alternativen.",
     "week": "Die Woche: sieben Tage mit Datum, Wetter und Anlass, und für jeden ein Look aus dem Schrank.",
     "trip": "Eine Reise nach Berlin: ein Look für jeden Tag mit Datum, Wetter und Anlass, daneben die Packliste.",
+    "events": "Die Seite Termine: drei Termine mit Datum und Anlass, zwei davon mit einem reservierten Look.",
     "closet": "Der Schrank: freigestellte Kleidungsstücke im Raster mit Suche, Filtern und Kategorien.",
     "item": "Eine dunkelblaue Wollhose im Detail, mit Farbe, Art, Material, Muster und Stil.",
     "rating": "Eine Outfit-Bewertung: insgesamt 8 von 10, die wichtigste Änderung und Punkte für jedes Kriterium.",
@@ -323,6 +324,11 @@
         "title": "Koffer packen",
         "text": "Sag, wohin es geht und was deine Tasche fasst. Die App packt wenige Teile, aus denen viele Looks werden, passend zum Wetter am Ziel, und macht dir eine Packliste zum Abhaken. Unterwegs schlägt sie nur vor, was in deiner Tasche ist.",
         "example": "Fünf Tage Berlin mit Handgepäck: Den dicken Mantel trägst du auf der Hinreise, und zwei Hosen reichen."
+      },
+      "events": {
+        "title": "Look für einen Termin",
+        "text": "Trag eine Hochzeit oder ein Konzert ein, bis zu etwa elf Monate im Voraus, und reserviere einen Look dafür. Er bleibt, bis der Tag da ist. Ist kurz vorher ein Teil in der Wäsche oder verliehen, erinnert dich die App.",
+        "example": "In fünf Tagen ist die Hochzeit, und das weiße Hemd liegt noch in der Wäsche. Die App sagt es dir, solange noch Zeit ist."
       },
       "rating": {
         "title": "Outfit-Bewertung",
