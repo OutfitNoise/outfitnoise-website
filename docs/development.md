@@ -60,7 +60,7 @@ To add a language:
 
 ## Themes
 
-The style sheets in `src/styles/themes`, the fonts, the logo, the cut-out clothes and the screenshots are **copies from the app**. The screenshots show version 0.15.0. The website never reads the repository of the app.
+The style sheets in `src/styles/themes`, the fonts, the logo, the cut-out clothes and the screenshots are **copies from the app**. The screenshots show version 0.16.0. The website never reads the repository of the app.
 
 - `<html data-theme data-mode>` is the whole switch. Everything visible follows from the tokens, so a component never asks for a theme. Use classes such as `bg-surface`, `text-ink`, `rounded-card` and `type-display`, never a fixed colour or corner.
 - A small script in `<head>` puts on the saved theme before the first paint. The server always sends NOISE in dark.
