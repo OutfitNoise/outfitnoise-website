@@ -144,6 +144,7 @@
     "week": "Die Woche: sieben Tage mit Datum, Wetter und Anlass, und für jeden ein Look aus dem Schrank.",
     "trip": "Eine Reise nach Berlin: ein Look für jeden Tag mit Datum, Wetter und Anlass, daneben die Packliste.",
     "events": "Die Seite Später: eine Reise und drei Termine mit Datum und Anlass, zwei davon mit einem reservierten Look.",
+    "recreate": "Ein Bild von einem Look neben dem nachgebauten Look aus dem Schrank, bewertet mit „Sehr nah“, dazu eine Liste, die beide Teil für Teil vergleicht.",
     "closet": "Der Schrank: freigestellte Kleidungsstücke im Raster mit Suche, Filtern und Kategorien.",
     "item": "Eine dunkelblaue Wollhose im Detail, mit Farbe, Art, Material, Muster und Stil.",
     "rating": "Eine Outfit-Bewertung: insgesamt 8 von 10, die wichtigste Änderung und Punkte für jedes Kriterium.",
@@ -330,6 +331,11 @@
         "text": "Trag eine Hochzeit oder ein Konzert ein, bis zu etwa elf Monate im Voraus, und reserviere einen Look dafür. Er bleibt, bis der Tag da ist. Ist kurz vorher ein Teil in der Wäsche oder verliehen, erinnert dich die App.",
         "example": "In fünf Tagen ist die Hochzeit, und das weiße Hemd liegt noch in der Wäsche. Die App sagt es dir, solange noch Zeit ist."
       },
+      "recreate": {
+        "title": "Look nachbauen",
+        "text": "Gib der App ein Bild, einen Screenshot oder einen Link, zum Beispiel von Pinterest. Die KI baut den Look aus deinen eigenen Teilen nach, und die App sagt zu jedem, ob es passt, ähnlich ist oder fehlt.",
+        "example": "Der Mantel auf dem Bild ist lang und grau, deiner auch. Nur die Aktentasche fehlt, und der Look geht auch ohne sie."
+      },
       "rating": {
         "title": "Outfit-Bewertung",
         "text": "Schick ein Foto von dem, was du trägst. Du bekommst Punkte für Farben, Schichten, Schuhe, Anlass und mehr, siehst, was schon passt, und die Änderung, die am meisten bringt. Was das Foto nicht zeigt, bekommt keine Punkte.",
@@ -498,7 +504,7 @@
       },
       {
         "title": "Was den Server verlässt",
-        "text": "Fotos und Worte einer KI-Aktion gehen an den Anbieter, den du gewählt hast. Für das Wetter geht eine auf etwa einen Kilometer gerundete Position an Open-Meteo, für eine Reise die des Ziels. Bei Shop-Links und Produktsuche fragt die App auch diese Dienste."
+        "text": "Fotos und Worte einer KI-Aktion gehen an den Anbieter, den du gewählt hast. Für das Wetter geht eine auf etwa einen Kilometer gerundete Position an Open-Meteo, für eine Reise die des Ziels. Bei Shop-Links, Links zum Bild eines Looks und der Produktsuche fragt die App auch diese Dienste."
       }
     ],
     "backupTitle": "Backups brauchen zwei Dinge",

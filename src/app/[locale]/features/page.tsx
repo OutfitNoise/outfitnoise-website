@@ -21,7 +21,7 @@ export const generateMetadata = () => pageMetadata("features");
 type FeatureId = keyof Messages["features"]["items"];
 const GROUPS: Record<keyof Messages["features"]["groups"], FeatureId[]> = {
   closet: ["wardrobe", "recognition", "scan", "accessories"],
-  ai: ["suggestions", "week", "trip", "events", "rating", "aware"],
+  ai: ["suggestions", "week", "trip", "events", "recreate", "rating", "aware"],
   you: ["profile", "onboarding", "themes", "languages"],
   system: ["providers", "invites", "selfHosting"],
 };
@@ -33,6 +33,7 @@ const SHOTS: Partial<Record<FeatureId, ShotId>> = {
   week: "week",
   trip: "trip",
   events: "events",
+  recreate: "recreate",
   rating: "rating",
   aware: "noise-ai",
   profile: "style-dna",
