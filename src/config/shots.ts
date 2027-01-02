@@ -9,6 +9,7 @@ export type ShotId =
   | "events"
   | "recreate"
   | "closet"
+  | "laundry"
   | "item"
   | "rating"
   | "noise-ai"

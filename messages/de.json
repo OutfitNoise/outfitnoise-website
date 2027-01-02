@@ -145,6 +145,7 @@
     "trip": "Eine Reise nach Berlin: ein Look für jeden Tag mit Datum, Wetter und Anlass, daneben die Packliste.",
     "events": "Die Seite Später: eine Reise und drei Termine mit Datum und Anlass, zwei davon mit einem reservierten Look.",
     "recreate": "Ein Bild von einem Look neben dem nachgebauten Look aus dem Schrank, bewertet mit „Sehr nah“, dazu eine Liste, die beide Teil für Teil vergleicht.",
+    "laundry": "Die Seite Wäsche: fällige Teile, jedes mit einem Haken, und darunter die Wäsche nach Ladungen sortiert.",
     "closet": "Der Schrank: freigestellte Kleidungsstücke im Raster mit Suche, Filtern und Kategorien.",
     "item": "Eine dunkelblaue Wollhose im Detail, mit Farbe, Art, Material, Muster und Stil.",
     "rating": "Eine Outfit-Bewertung: insgesamt 8 von 10, die wichtigste Änderung und Punkte für jedes Kriterium.",
@@ -282,7 +283,7 @@
   },
   "features": {
     "title": "Was es kann",
-    "lead": "Fünfzehn Dinge, die OUTFITNOISE heute wirklich kann. Jeder Screenshot stammt aus der App, mit erfundener Beispielkleidung. Auch die Antworten der KI darin sind Beispieltexte.",
+    "lead": "Neunzehn Dinge, die OUTFITNOISE heute wirklich kann. Jeder Screenshot stammt aus der App, mit erfundener Beispielkleidung. Auch die Antworten der KI darin sind Beispieltexte.",
     "contents": "Auf dieser Seite",
     "groups": {
       "closet": "Dein Schrank",
@@ -310,6 +311,11 @@
         "title": "Accessoires",
         "text": "Taschen, Gürtel, Schals, Mützen und Schmuck gehören genauso zum Schrank und können Teil jedes Looks sein.",
         "example": "Du trägst Silber und magst es dezent. Das sagst du einmal im Stilprofil, und die Vorschläge richten sich danach."
+      },
+      "laundry": {
+        "title": "Wissen, was in die Wäsche muss",
+        "text": "Die App zählt, wie oft du ein Teil getragen hast, und sagt, wann es in die Wäsche sollte. Ein Tippen gibt es hinein, und die Wäsche liegt schon sortiert nach Farbe und Material. Nach dem Waschen holst du die ganze Ladung mit einem Tippen zurück.",
+        "example": "Das weiße Shirt nach einem Tag, die Jeans nach sechs. Für deinen Lieblingspullover legst du eine eigene Zahl fest, und die App hält sich daran."
       },
       "suggestions": {
         "title": "Looks für heute und morgen",
