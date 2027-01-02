@@ -145,6 +145,7 @@
     "trip": "A trip to Berlin: a look for each day with date, weather and occasion, and next to it the packing list.",
     "events": "The page Later: a trip and three events with date and occasion, two of them with a reserved look.",
     "recreate": "A picture of a look beside the look rebuilt from the closet, rated “Very close”, with a list that compares them piece by piece.",
+    "laundry": "The page Laundry: pieces that need a wash with a tick each, and below them the laundry sorted into loads.",
     "closet": "The closet: a grid of cut-out garments with search, filters and categories.",
     "item": "Navy wool trousers in detail, with colour, type, material, pattern and style.",
     "rating": "An outfit rating: 8 out of 10 overall, one change that helps most and a score for each criterion.",
@@ -282,7 +283,7 @@
   },
   "features": {
     "title": "What it does",
-    "lead": "Fifteen things that OUTFITNOISE really does today. Every screenshot comes from the app, with invented sample clothes. The answers of the AI in them are sample texts too.",
+    "lead": "Nineteen things that OUTFITNOISE really does today. Every screenshot comes from the app, with invented sample clothes. The answers of the AI in them are sample texts too.",
     "contents": "On this page",
     "groups": {
       "closet": "Your closet",
@@ -310,6 +311,11 @@
         "title": "Accessories",
         "text": "Bags, belts, scarves, hats and jewellery belong to the closet like everything else, and can be part of every look.",
         "example": "You wear silver and like it subtle. You say this once in your style profile, and the suggestions follow it."
+      },
+      "laundry": {
+        "title": "Know what needs a wash",
+        "text": "The app counts how often you wore a piece and says when it needs a wash. One tap sends it into the laundry, which comes sorted into loads by colour and material. After the wash, one tap brings the whole load back.",
+        "example": "The white shirt after one day, the jeans after six. You set your own number for your favourite sweater, and the app keeps to it."
       },
       "suggestions": {
         "title": "Looks for today and tomorrow",
